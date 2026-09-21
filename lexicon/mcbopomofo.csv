@@ -5563,6 +5563,7 @@
 上奏	5	shang4 zou4
 上好	92	shang4 hao3
 上好的	6	shang4 hao3 de5
+上妝	0	shang4 zhuang1
 上學	313	shang4 xue2
 上學時	2	shang4 xue2 shi2
 上學校	14	shang4 xue2 xiao4
@@ -5587,6 +5588,7 @@
 上工	48	shang4 gong1
 上市	636	shang4 shi4
 上市案	1	shang4 shi4 an4
+上市櫃	0	shang4 shi4 gui4
 上帝	385	shang4 di4
 上帝教	2	shang4 di4 jiao4
 上年	18	shang4 nian2
@@ -5862,6 +5864,7 @@
 下作	11	xia4 zuo4
 下來	3427	xia4 lai2
 下來到	3	xia4 lai2 dao4
+下修	0	xia4 xiu1
 下傳	13	xia4 chuan2
 下傾	3	xia4 qing1
 下元	1	xia4 yuan2
@@ -7898,6 +7901,7 @@
 中國菜	2	zhong1 guo2 cai4
 中國話	49	zhong1 guo2 hua4
 中國農民銀行	0	zhong1 guo2 nong2 min2 yin2 hang2
+中國醫	0	zhong1 guo2 yi1
 中國醫藥	13	zhong1 guo2 yi1 yao4
 中國醫藥學院	7	zhong1 guo2 yi1 yao4 xue2 yuan4
 中國銀行	1	zhong1 guo2 yin2 hang2
@@ -7977,6 +7981,7 @@
 中子	30	zhong1 zi3
 中子彈	0	zhong1 zi3 dan4
 中子星	2	zhong1 zi3 xing1
+中字輩	0	zhong1 zi4 bei4
 中孝介	0	zhong1 xiao4 jie4
 中學	505	zhong1 xue2
 中學生	71	zhong1 xue2 sheng1
@@ -8019,6 +8024,7 @@
 中山美穂	0	zhong1 shan1 mei3 sui4
 中山裝	3	zhong1 shan1 zhuang1
 中山路	42	zhong1 shan1 lu4
+中山醫	0	zhong1 shan1 yi1
 中山醫學	1	zhong1 shan1 yi1 xue2
 中山醫學院	1	zhong1 shan1 yi1 xue2 yuan4
 中山陵	0	zhong1 shan1 ling2
@@ -8079,7 +8085,9 @@
 中捷	0	zhong1 jie2
 中提琴	16	zhong1 ti2 qin2
 中支	9	zhong1 zhi1
+中教	0	zhong1 jiao4
 中教司	15	zhong1 jiao4 si1
+中教大	0	zhong1 jiao4 da4
 中文	1960	zhong1 wen2
 中文化	50	zhong1 wen2 hua4
 中文台	12	zhong1 wen2 tai2
@@ -8213,6 +8221,8 @@
 中秋月餅	1	zhong1 qiu1 yue4 bing3
 中秋節	59	zhong1 qiu1 jie2
 中科	0	zhong1 ke1
+中科大	0	zhong1 ke1 da4
+中科實中	0	zhong1 ke1 shi2 zhong1
 中科院	34	zhong1 ke1 yuan4
 中程	37	zhong1 cheng2
 中程計劃	0	zhong1 cheng2 ji4 hua4
@@ -8262,6 +8272,7 @@
 中肯	38	zhong4 ken3
 中胚層	1	zhong1 pei1 ceng2
 中腦	2	zhong1 nao3
+中臺	0	zhong1 tai2
 中興	238	zhong1 xing1
 中興大學	19	zhong1 xing1 da4 xue2
 中興大業	0	zhong1 xing1 da4 ye4
@@ -8300,6 +8311,7 @@
 中華航空公司	3	zhong1 hua2 hang2 kong1 gong1 si1
 中華衛星一號	8	zhong1 hua2 wei4 xing1 yi1 hao4
 中華路	31	zhong1 hua2 lu4
+中華醫大	0	zhong1 hua2 yi1 da4
 中華醫專	0	zhong1 hua2 yi1 zhuan1
 中華隊	124	zhong1 hua2 dui4
 中華電信	139	zhong1 hua2 dian4 xin4
@@ -9294,6 +9306,7 @@
 乳酸	33	ru3 suan1
 乳酸菌	19	ru3 suan1 jun4
 乳酸鈣	2	ru3 suan1 gai4
+乳霜	0	ru3 shuang1
 乳頭	22	ru3 tou2
 乳頭狀	0	ru3 tou2 zhuang4
 乳類	31	ru3 lei4
@@ -10863,6 +10876,7 @@
 交易法	36	jiao1 yi4 fa3
 交易稅	4	jiao1 yi4 shui4
 交易網	3	jiao1 yi4 wang3
+交易量	0	jiao1 yi4 liang4
 交替	70	jiao1 ti4
 交替法	0	jiao1 ti4 fa3
 交會	59	jiao1 hui4
@@ -11592,6 +11606,7 @@
 仁弟	0	ren2 di4
 仁德	25	ren2 de2
 仁德區	0	ren2 de2 qu1
+仁德醫專	0	ren2 de2 yi1 zhuan1
 仁心	3	ren2 xin1
 仁心仁術	1	ren2 xin1 ren2 shu4
 仁愛	134	ren2 ai4
@@ -13093,6 +13108,7 @@
 住家	171	zhu4 jia1
 住宿	290	zhu4 su4
 住宿生	23	zhu4 su4 sheng1
+住宿費	0	zhu4 su4 fei4
 住寺	0	zhu4 si4
 住居	6	zhu4 ju1
 住屋	47	zhu4 wu1
@@ -14155,7 +14171,7 @@
 便餐桌	1	bian4 can1 zhuo1
 俀	0	tui3
 俁	7	yu3
-係	6351	xi5
+係	6351	xi4
 係數	86	xi4 shu4
 係數值	2	xi4 shu4 zhi2
 係為	18	xi4 wei2
@@ -14358,6 +14374,8 @@
 保溫瓶	1	bao3 wen1 ping2
 保溫箱	4	bao3 wen1 xiang1
 保溼	11	bao3 shi1
+保濕	0	bao3 shi1
+保濕度	0	bao3 shi1 du4
 保濟丸	9	bao3 ji4 wan2
 保特瓶	15	bao3 te4 ping2
 保生大帝	1	bao3 sheng1 da4 di4
@@ -14612,12 +14630,14 @@
 修修補補	2	xiu1 xiu1 bu3 bu3
 修到	9	xiu1 dao4
 修剪	30	xiu1 jian3
+修圖	0	xiu1 tu2
 修士	10	xiu1 shi4
 修女	78	xiu1 nu3
 修好	65	xiu1 hao3
 修定	21	xiu1 ding4
 修容餅	2	xiu1 rong2 bing3
 修己安人	0	xiu1 ji3 an1 ren2
+修平	0	xiu1 ping2
 修建	50	xiu1 jian4
 修得	12	xiu1 de5
 修復	195	xiu1 fu4
@@ -15635,6 +15655,7 @@
 做圈套	0	zuo4 quan1 tao4
 做在	12	zuo4 zai4
 做壽	3	zuo4 shou4
+做多	0	zuo4 duo1
 做夢	61	zuo4 meng4
 做大	51	zuo4 da4
 做好	567	zuo4 hao3
@@ -15668,6 +15689,7 @@
 做生日	0	zuo4 sheng1 ri4
 做的	1080	zuo4 de5
 做禮拜	8	zuo4 li3 bai4
+做空	0	zuo4 kong1
 做筆錄	4	zuo4 bi3 lu4
 做答	6	zuo4 da2
 做聲	3	zuo4 sheng1
@@ -15709,6 +15731,7 @@
 停入	1	ting2 ru4
 停刊	42	ting2 kan1
 停刊處分	0	ting2 kan1 chu3 fen4
+停利	0	ting2 li4
 停到	2	ting2 dao4
 停勻	2	ting2 yun2
 停售	2	ting2 shou4
@@ -16270,6 +16293,7 @@
 備品	1	bei4 pin3
 備嘗	3	bei4 chang2
 備嘗艱辛	1	bei4 chang2 jian1 xin1
+備審	0	bei4 shen3
 備忘	76	bei4 wang4
 備忘錄	69	bei4 wang4 lu4
 備感	23	bei4 gan3
@@ -16686,6 +16710,7 @@
 像距	0	xiang4 ju4
 僐	0	shan4
 僑	464	qiao2
+僑光	0	qiao2 guang1
 僑光商專	0	qiao2 guang1 shang1 zhuan1
 僑務	19	qiao2 wu4
 僑務委員	10	qiao2 wu4 wei3 yuan2
@@ -17024,6 +17049,7 @@
 儲蓄率	12	chu2 xu4 lu4
 儲蓄金	3	chu2 xu4 jin1
 儲蓄銀行	4	chu2 xu4 yin2 hang2
+儲蓄險	0	chu2 xu4 xian3
 儲藏	35	chu2 cang2
 儲藏室	9	chu2 cang2 shi4
 儲藏所	0	chu2 cang2 suo3
@@ -17079,7 +17105,9 @@
 元嘉	0	yuan2 jia1
 元培	27	yuan2 pei2
 元培醫事	0	yuan2 pei2 yi1 shi4
+元培醫大	0	yuan2 pei2 yi1 da4
 元培醫專	0	yuan2 pei2 yi1 zhuan1
+元大	0	yuan2 da4
 元太祖	1	yuan2 tai4 zu3
 元始	0	yuan2 shi3
 元宵	112	yuan2 xiao1
@@ -18078,8 +18106,10 @@
 內戰	87	nei4 zhan4
 內接	15	nei4 jie1
 內接式	0	nei4 jie1 shi4
+內推	0	nei4 tui1
 內插	5	nei4 cha1
 內插法	0	nei4 cha1 fa3
+內搭	0	nei4 da1
 內摩擦	0	nei4 mo2 ca1
 內放	5	nei4 fang4
 內政	1036	nei4 zheng4
@@ -20875,6 +20905,7 @@
 凝聚	229	ning2 ju4
 凝聚力	20	ning2 ju4 li4
 凝脂	2	ning2 zhi1
+凝膠	0	ning2 jiao1
 凝血	28	ning2 xie3
 凝血劑	2	ning2 xie3 ji4
 凝血因子	13	ning2 xie3 yin1 zi3
@@ -20884,6 +20915,7 @@
 凝重	19	ning2 zhong4
 凝集	3	ning2 ji2
 凝集力	0	ning2 ji2 li4
+凝霜	0	ning2 shuang1
 凞	0	xi1
 凟	0	du2
 几	45	ji3
@@ -20932,6 +20964,7 @@
 凰	107	huang2
 凰鳳	0	huang2 feng4
 凱	1053	kai3
+凱基	0	kai3 ji1
 凱塞琳	0	kai3 se4 lin2
 凱子	16	kai3 zi5
 凱恩斯	1	kai3 en1 si1
@@ -21663,6 +21696,7 @@
 分派	44	fen1 pai4
 分流	48	fen1 liu2
 分清	13	fen1 qing1
+分潤	0	fen1 run4
 分為	745	fen1 wei2
 分爨	0	fen1 cuan4
 分牌	0	fen1 pai2
@@ -22954,11 +22988,13 @@
 前桅	0	qian2 wei2
 前棟	0	qian2 dong4
 前樓	0	qian2 lou2
+前標	0	qian2 biao1
 前橋	0	qian2 qiao2
 前次	6	qian2 ci4
 前款	1	qian2 kuan3
 前步	1	qian2 bu4
 前段	22	qian2 duan4
+前段班	0	qian2 duan4 ban1
 前沿	3	qian2 yan2
 前清	9	qian2 qing1
 前滾	3	qian2 gun3
@@ -24118,6 +24154,7 @@
 加穿	0	jia1 chuan1
 加等	7	jia1 deng3
 加算	0	jia1 suan4
+加簽	0	jia1 qian1
 加粗	7	jia1 cu1
 加組	2	jia1 zu3
 加給	28	jia1 ji3
@@ -24717,6 +24754,7 @@
 募捐	11	mu4 juan1
 募款	244	mu4 kuan3
 募用	0	mu4 yong4
+募資	0	mu4 zi1
 募集	90	mu4 ji2
 勠	0	lu4
 勡	0	piao4
@@ -24778,6 +24816,7 @@
 勤有功嬉無益	0	qin2 you3 gong1 xi1 wu2 yi4
 勤樸	0	qin2 pu2
 勤洗勤換	0	qin2 xi3 qin2 huan4
+勤益	0	qin2 yi4
 勤益工專	0	qin2 yi4 gong1 zhuan1
 勤練	17	qin2 lian4
 勤美	0	qin2 mei3
@@ -24986,6 +25025,7 @@
 包機去	0	bao1 ji1 qu4
 包法利夫人	0	bao1 fa3 li4 fu1 ren2
 包涵	26	bao1 han2
+包牌	0	bao1 pai2
 包產	5	bao1 chan3
 包產到戶	4	bao1 chan3 dao4 hu4
 包皮	8	bao1 pi2
@@ -25233,6 +25273,7 @@
 北叟失馬	0	bei3 sou3 shi1 ma3
 北周	4	bei3 zhou1
 北商	4	bei3 shang1
+北商大	0	bei3 shang1 da4
 北回歸線	1	bei3 hui2 gui1 xian4
 北國	145	bei3 guo2
 北國風光	1	bei3 guo2 feng1 guang1
@@ -25268,6 +25309,7 @@
 北市	4142	bei3 shi4
 北市人	6	bei3 shi4 ren2
 北市商	2	bei3 shi4 shang1
+北市大	0	bei3 shi4 da4
 北師	22	bei3 shi1
 北師專	1	bei3 shi1 zhuan1
 北平	115	bei3 ping2
@@ -25284,6 +25326,8 @@
 北捷	0	bei3 jie2
 北援	0	bei3 yuan2
 北支	2	bei3 zhi1
+北教	0	bei3 jiao4
+北教大	0	bei3 jiao4 da4
 北斗	26	bei3 dou3
 北斗七星	2	bei3 dou3 qi1 xing1
 北斗星	2	bei3 dou3 xing1
@@ -25334,6 +25378,8 @@
 北濱公路	0	bei3 bin1 gong1 lu4
 北瓜	0	bei3 gua1
 北疆	2	bei3 jiang1
+北科	0	bei3 ke1
+北科大	0	bei3 ke1 da4
 北站	8	bei3 zhan4
 北端	17	bei3 duan1
 北竿	30	bei3 gan1
@@ -25357,6 +25403,8 @@
 北蟲草	0	bei3 chong2 cao3
 北街	19	bei3 jie1
 北調南腔	0	bei3 diao4 nan2 qiang1
+北護	0	bei3 hu4
+北護大	0	bei3 hu4 da4
 北起	6	bei3 qi3
 北越	8	bei3 yue4
 北越軍	0	bei3 yue4 jun1
@@ -26677,6 +26725,7 @@
 南國風光	0	nan2 guo2 feng1 guang1
 南園	3	nan2 yuan2
 南城	0	nan2 cheng2
+南大	0	nan2 da4
 南大附中	1	nan2 da4 fu4 zhong1
 南天門	2	nan2 tian1 men2
 南太平洋	25	nan2 tai4 ping2 yang2
@@ -26718,6 +26767,8 @@
 南征	6	nan2 zheng1
 南征北戰	1	nan2 zheng1 bei3 zhan4
 南征北討	4	nan2 zheng1 bei3 tao3
+南應	0	nan2 ying4
+南應大	0	nan2 ying4 da4
 南投	297	nan2 tou2
 南投人	9	nan2 tou2 ren2
 南投區	1	nan2 tou2 qu1
@@ -26818,11 +26869,14 @@
 南腔北調	3	nan2 qiang1 bei3 diao4
 南自	1	nan2 zi4
 南至	7	nan2 zhi4
+南臺	0	nan2 tai2
 南船	0	nan2 chuan2
 南船北馬	0	nan2 chuan2 bei3 ma3
 南英	7	nan2 ying1
 南英商工	0	nan2 ying1 shang1 gong1
 南華	31	nan2 hua2
+南藝	0	nan2 yi4
+南藝大	0	nan2 yi4 da4
 南蘇丹	0	nan2 su1 dan1
 南蠻	0	nan2 man2
 南蠻鴃舌	0	nan2 man2 jue2 she2
@@ -26830,6 +26884,8 @@
 南街	6	nan2 jie1
 南西店	3	nan2 xi1 dian4
 南詔	0	nan2 zhao4
+南護	0	nan2 hu4
+南護專	0	nan2 hu4 zhuan1
 南越	8	nan2 yue4
 南路	163	nan2 lu4
 南軍	7	nan2 jun1
@@ -26891,6 +26947,7 @@
 博士後	11	bo2 shi4 hou4
 博士後研究	7	bo2 shi4 hou4 yan2 jiu4
 博士班	104	bo2 shi4 ban1
+博士生	0	bo2 shi4 sheng1
 博士級	4	bo2 shi4 ji2
 博多拉麵	1	bo2 duo1 la1 mian4
 博大	24	bo2 da4
@@ -29756,6 +29813,7 @@
 台南科學園區	11	tai2 nan2 ke1 xue2 yuan2 qu1
 台南縣	187	tai2 nan2 xian4
 台南縣長	5	tai2 nan2 xian4 zhang3
+台南護專	0	tai2 nan2 hu4 zhuan1
 台哥大	11	tai2 ge1 da4
 台商	466	tai2 shang1
 台啟	2	tai2 qi3
@@ -29773,11 +29831,14 @@
 台尺	12	tai2 chi3
 台州	0	tai2 zhou1
 台布	1	tai2 bu4
+台師	0	tai2 shi1
+台師大	0	tai2 shi1 da4
 台幣	889	tai2 bi4
 台座	2	tai2 zuo4
 台廿一線	1	tai2 nian4 yi1 xian4
 台式	24	tai2 shi4
 台式肉粽	0	tai2 shi4 rou4 zong4
+台彩	0	tai2 cai3
 台後	54	tai2 hou4
 台拉維夫	2	tai2 la1 wei2 fu1
 台揚科技	0	tai2 yang2 ke1 ji4
@@ -29805,6 +29866,9 @@
 台泥企業	0	tai2 ni2 qi4 ye4
 台海	95	tai2 hai3
 台海兩岸	3	tai2 hai3 liang3 an4
+台清交	0	tai2 qing1 jiao1
+台清交成	0	tai2 qing1 jiao1 cheng2
+台清交成政	0	tai2 qing1 jiao1 cheng2 zheng4
 台澎	9	tai2 peng2
 台澎金馬	7	tai2 peng2 jin1 ma3
 台灣	24111	tai2 wan1
@@ -29872,6 +29936,7 @@
 台省	9	tai2 sheng3
 台研社	12	tai2 yan2 she4
 台硝公司	0	tai2 xiao1 gong1 si1
+台科	0	tai2 ke1
 台科大	12	tai2 ke1 da4
 台積	0	tai2 ji1
 台積電	102	tai2 ji1 dian4
@@ -29894,10 +29959,12 @@
 台菜	4	tai2 cai4
 台菜餐廳	0	tai2 cai4 can1 ting1
 台藝	3	tai2 yi4
+台藝大	0	tai2 yi4 da4
 台裝貨	0	tai2 zhuang1 huo4
 台製	9	tai2 zhi4
 台製品	0	tai2 zhi4 pin3
 台西	22	tai2 xi1
+台西鄉	0	tai2 xi1 xiang1
 台視	207	tai2 shi4
 台視公司	0	tai2 shi4 gong1 si1
 台詞	59	tai2 ci2
@@ -29924,6 +29991,8 @@
 台風	14	tai2 feng1
 台風穩健	0	tai2 feng1 wen3 jian4
 台駕	0	tai2 jia4
+台體	0	tai2 ti3
+台體大	0	tai2 ti3 da4
 台鳳	20	tai2 feng4
 台鳳公司	1	tai2 feng4 gong1 si1
 台鹽	55	tai2 yan2
@@ -30710,6 +30779,7 @@
 合家	8	he2 jia1
 合家歡	2	he2 jia1 huan1
 合度	33	he2 du4
+合庫	0	he2 ku4
 合庫隊	11	he2 ku4 dui4
 合式	60	he2 shi4
 合彈	0	he2 tan2
@@ -32557,6 +32627,7 @@
 和緩	30	he2 huan3
 和縣	15	he2 xian4
 和美	113	he2 mei3
+和美實校	0	he2 mei3 shi2 xiao4
 和美鎮	0	he2 mei3 zhen4
 和而不同	5	he2 er2 bu4 tong2
 和聲	33	he2 sheng1
@@ -33182,6 +33253,7 @@
 唆使者	0	suo1 shi3 zhe3
 唇	278	chun2
 唇亡齒寒	2	chun2 wang2 chi3 han2
+唇彩	0	chun2 cai3
 唇槍舌劍	4	chun2 qiang1 she2 jian4
 唇槍舌戰	1	chun2 qiang1 she2 zhan4
 唇瓣	1	chun2 ban4
@@ -33190,8 +33262,10 @@
 唇舌	11	chun2 she2
 唇舌之爭	0	chun2 she2 zhi1 zheng1
 唇色	4	chun2 se4
+唇蜜	0	chun2 mi4
 唇角	1	chun2 jiao3
 唇部	7	chun2 bu4
+唇釉	0	chun2 you4
 唇音	0	chun2 yin1
 唇齒	5	chun2 chi3
 唇齒之邦	0	chun2 chi3 zhi1 bang1
@@ -33584,6 +33658,7 @@
 商研所	1	shang1 yan2 suo3
 商社	19	shang1 she4
 商科	12	shang1 ke1
+商管	0	shang1 guan3
 商約	1	shang1 yue1
 商職	7	shang1 zhi2
 商船	30	shang1 chuan2
@@ -34341,6 +34416,7 @@
 單眼皮	3	dan1 yan3 pi2
 單程	10	dan1 cheng2
 單程票	1	dan1 cheng2 piao4
+單筆	0	dan1 bi3
 單簧管	9	dan1 huang2 guan3
 單糖	2	dan1 tang2
 單系	2	dan1 xi4
@@ -34582,6 +34658,7 @@
 嘉南大圳	2	jia1 nan2 da4 zun4
 嘉南平原	12	jia1 nan2 ping2 yuan2
 嘉南藥專	0	jia1 nan2 yao4 zhuan1
+嘉大	0	jia1 da4
 嘉定	1	jia1 ding4
 嘉尚	0	jia1 shang4
 嘉峪關	2	jia1 yu4 guan1
@@ -34596,6 +34673,7 @@
 嘉祐	0	jia1 you4
 嘉禮	2	jia1 li3
 嘉禾	4	jia1 he2
+嘉科實中	0	jia1 ke1 shi2 zhong1
 嘉納	3	jia1 na4
 嘉縣	7	jia1 xian4
 嘉縣人	1	jia1 xian4 ren2
@@ -34616,6 +34694,7 @@
 嘉義雞肉飯	1	jia1 yi4 ji1 rou4 fan4
 嘉興	10	jia1 xing1
 嘉興府	0	jia1 xing1 fu3
+嘉藥	0	jia1 yao4
 嘉言	3	jia1 yan2
 嘉言錄	2	jia1 yan2 lu4
 嘉許	7	jia1 xu3
@@ -35723,6 +35802,7 @@
 回聲	16	hui2 sheng1
 回航	15	hui2 hang2
 回航途中	0	hui2 hang2 tu2 zhong1
+回補	0	hui2 bu3
 回覆	101	hui2 fu4
 回見	1	hui2 jian4
 回診	0	hui2 zhen3
@@ -35862,6 +35942,8 @@
 囡囡	6	nan1 nan1
 団	0	tuan2
 囤	84	tun2
+囤房	0	tun2 fang2
+囤房稅	0	tun2 fang2 shui4
 囤積	74	tun2 ji1
 囤積居奇	5	tun2 ji1 ju1 qi2
 囥	0	kang4
@@ -36061,7 +36143,10 @@
 國務院	104	guo2 wu4 yuan4
 國務院副總理	9	guo2 wu4 yuan4 fu4 zong3 li3
 國勢	21	guo2 shi4
+國北教	0	guo2 bei3 jiao4
+國北護	0	guo2 bei3 hu4
 國協	29	guo2 xie2
+國南護	0	guo2 nan2 hu4
 國史	43	guo2 shi3
 國史大綱	0	guo2 shi3 da4 gang1
 國史館	6	guo2 shi3 guan3
@@ -36329,6 +36414,7 @@
 國統會	51	guo2 tong3 hui4
 國統綱領	7	guo2 tong3 gang1 ling3
 國罵	1	guo2 ma4
+國考	0	guo2 kao3
 國聯	126	guo2 lian2
 國腳	2	guo2 jiao3
 國舅	0	guo2 jiu4
@@ -36470,6 +36556,7 @@
 國音	24	guo2 yin1
 國風	43	guo2 feng1
 國體	26	guo2 ti3
+國體大	0	guo2 ti3 da4
 國高中	21	guo2 gao1 zhong1
 國魂	5	guo2 hun2
 圌	0	chui2
@@ -38582,6 +38669,7 @@
 填字遊戲	0	tian2 zi4 you2 xi4
 填寫	105	tian2 xie3
 填平	10	tian2 ping2
+填志願	0	tian2 zhi4 yuan4
 填成	3	tian2 cheng2
 填房	1	tian2 fang2
 填料	5	tian2 liao4
@@ -38590,6 +38678,7 @@
 填海造地	1	tian2 hai3 zao4 di4
 填滿	43	tian2 man3
 填空	4	tian2 kong4
+填答	0	tian2 da2
 填表	4	tian2 biao3
 填表格	0	tian2 biao3 ge2
 填補	71	tian2 bu3
@@ -38800,6 +38889,7 @@
 增訂	79	zeng1 ding4
 增訂本	0	zeng1 ding4 ben3
 增設	128	zeng1 she4
+增貸	0	zeng1 dai4
 增資	103	zeng1 zi1
 增進	313	zeng1 jin4
 增長	248	zeng1 chang2
@@ -39546,6 +39636,8 @@
 外端	0	wai4 duan1
 外籍	374	wai4 ji2
 外籍人士	24	wai4 ji2 ren2 shi4
+外籍生	0	wai4 ji2 sheng1
+外系	0	wai4 xi4
 外線	170	wai4 xian4
 外線投籃	0	wai4 xian4 tou2 lan2
 外縣	32	wai4 xian4
@@ -39859,6 +39951,7 @@
 多發性	7	duo1 fa1 xing4
 多發性硬化症	1	duo1 fa1 xing4 ying4 hua4 zheng4
 多的	2147	duo1 de5
+多益	0	duo1 yi4
 多目標	12	duo1 mu4 biao1
 多相	27	duo1 xiang4
 多看	51	duo1 kan4
@@ -41142,6 +41235,7 @@
 大華工專	0	da4 hua2 gong1 zhuan1
 大華晚報	0	da4 hua2 wan3 bao4
 大華村	1	da4 hua2 cun1
+大葉	0	da4 ye4
 大葉大學	4	da4 ye4 da4 xue2
 大葉桉	0	da4 ye4 an1
 大葉高島屋	18	da4 ye4 gao1 dao3 wu1
@@ -42870,6 +42964,7 @@
 女學士	0	nu3 xue2 shi4
 女學生	37	nu3 xue2 sheng1
 女家長	3	nu3 jia1 zhang3
+女宿	0	nu3 su4
 女宿舍	0	nu3 su4 she4
 女將	44	nu3 jiang4
 女居士	0	nu3 ju1 shi4
@@ -43740,9 +43835,12 @@
 妛	0	chi1
 妜	0	jue2
 妝	613	zhuang1
+妝前乳	0	zhuang1 qian2 ru3
 妝台	8	zhuang1 tai2
 妝喬作勢	0	zhuang1 qiao2 zuo4 shi4
 妝奩	3	zhuang1 lian2
+妝容	0	zhuang1 rong2
+妝感	0	zhuang1 gan3
 妝扮	11	zhuang1 ban4
 妝模作樣	0	zhuang1 mo2 zuo4 yang4
 妝模做樣	0	zhuang1 mo2 zuo4 yang4
@@ -44141,7 +44239,7 @@
 娃娃鞋	6	wa2 wa2 xie2
 娃娃魚	3	wa2 wa5 yu2
 娃子	2	wa2 zi5
-娄	0	lv3
+娄	0	lv2
 娉	3	ping1
 娉婷	3	ping1 ting2
 娊	0	xian4
@@ -45290,6 +45388,7 @@
 學不會	5	xue2 bu2 hui4
 學人	129	xue2 ren2
 學以致用	7	xue2 yi3 zhi4 yong4
+學伴	0	xue2 ban4
 學位	319	xue2 wei4
 學來學去	1	xue2 lai2 xue2 qu4
 學分	223	xue2 fen1
@@ -45321,6 +45420,7 @@
 學士後醫學系	0	xue2 shi4 hou4 yi1 xue2 xi4
 學好	61	xue2 hao3
 學如逆水行舟	0	xue2 ru2 ni4 shui3 xing2 zhou1
+學妹	0	xue2 mei4
 學姊	20	xue2 jie3
 學姐	12	xue2 jie3
 學子	177	xue2 zi3
@@ -45361,6 +45461,7 @@
 學海	11	xue2 hai3
 學海無涯	1	xue2 hai3 wu2 ya2
 學海無涯勤是岸	0	xue2 hai3 wu2 ya2 qin2 shi4 an4
+學渣	0	xue2 zha1
 學測	81	xue2 ce4
 學測成績	12	xue2 ce4 cheng2 ji1
 學潮	7	xue2 chao2
@@ -45388,12 +45489,14 @@
 學科	315	xue2 ke1
 學科能力測驗	61	xue2 ke1 neng2 li4 ce4 yan4
 學租	2	xue2 zu1
+學程	0	xue2 cheng2
 學究	6	xue2 jiu4
 學究氣	1	xue2 jiu4 qi4
 學童	232	xue2 tong2
 學籍	23	xue2 ji2
 學系	459	xue2 xi4
 學級	1	xue2 ji2
+學經歷	0	xue2 jing1 li4
 學網	29	xue2 wang3
 學習	2944	xue2 xi2
 學習團	2	xue2 xi2 tuan2
@@ -45426,6 +45529,7 @@
 學說	143	xue2 shuo1
 學識	65	xue2 shi4
 學識淵博	3	xue2 shi4 yuan1 bo2
+學貸	0	xue2 dai4
 學費	218	xue2 fei4
 學起	16	xue2 qi3
 學起來	10	xue2 qi3 lai2
@@ -45433,15 +45537,18 @@
 學運領袖	9	xue2 yun4 ling3 xiu4
 學道	15	xue2 dao4
 學長	309	xue2 zhang3
+學長姐	0	xue2 zhang3 jie3
 學長學弟制	1	xue2 zhang3 xue2 di4 zhi4
 學門	37	xue2 men2
 學閥	5	xue2 fa2
 學院	1565	xue2 yuan4
 學院派	12	xue2 yuan4 pai4
 學雜費	38	xue2 za2 fei4
+學霸	0	xue2 ba4
 學非所用	1	xue2 fei1 suo3 yong4
 學風	14	xue2 feng1
 學養	35	xue2 yang3
+學餐	0	xue2 can1
 學館	36	xue2 guan3
 學齡	49	xue2 ling2
 學齡兒童	7	xue2 ling2 er2 tong2
@@ -45939,6 +46046,7 @@
 宏儒	3	hong2 ru2
 宏儒碩學	0	hong2 ru2 shuo4 xue2
 宏國	34	hong2 guo2
+宏國德霖	0	hong2 guo2 de2 lin2
 宏國隊	2	hong2 guo2 dui4
 宏圖	1	hong2 tu2
 宏圖大展	0	hong2 tu2 da4 zhan3
@@ -46134,6 +46242,7 @@
 定壓	2	ding4 ya1
 定奪	12	ding4 duo2
 定好	63	ding4 hao3
+定妝	0	ding4 zhuang1
 定婚	2	ding4 hun1
 定存	45	ding4 cun2
 定定	6	ding4 ding4
@@ -46243,6 +46352,7 @@
 宜	3133	yi2
 宜人	32	yi2 ren2
 宜古宜今	1	yi2 gu3 yi2 jin1
+宜大	0	yi2 da4
 宜安	0	yi2 an1
 宜家	3	yi2 jia1
 宜寧	0	yi2 ning2
@@ -47073,6 +47183,7 @@
 寒戰	1	han2 zhan4
 寒暄	16	han2 xuan1
 寒暑	77	han2 shu3
+寒暑假	0	han2 shu3 jia4
 寒暑易節	0	han2 shu3 yi4 jie2
 寒暑表	0	han2 shu3 biao3
 寒暑計	0	han2 shu3 ji4
@@ -47352,6 +47463,7 @@
 實驗性	45	shi2 yan4 xing4
 實驗所	4	shi2 yan4 suo3
 實驗法	4	shi2 yan4 fa3
+實驗班	0	shi2 yan4 ban1
 實驗的	43	shi2 yan4 de5
 實驗站	2	shi2 yan4 zhan4
 實驗者	1	shi2 yan4 zhe3
@@ -47561,6 +47673,7 @@
 寬闊	56	kuan1 kuo4
 寬闊無邊	0	kuan1 kuo4 wu2 bian1
 寬限	10	kuan1 xian4
+寬限期	0	kuan1 xian4 qi2
 寬頻	210	kuan1 pin2
 寬頻網路	24	kuan1 pin2 wang3 lu4
 寬鬆	87	kuan1 song1
@@ -47639,6 +47752,7 @@
 寶貴	224	bao3 gui4
 寶貴意見	6	bao3 gui4 yi4 jian4
 寶鑑	2	bao3 jian4
+寶雅	0	bao3 ya3
 寶雞	3	bao3 ji1
 寶馬	2	bao3 ma3
 寶麗金	4	bao3 li4 jin1
@@ -48033,6 +48147,7 @@
 專注於	63	zhuan1 zhu4 yu2
 專為	64	zhuan1 wei4
 專營	8	zhuan1 ying2
+專班	0	zhuan1 ban1
 專用	333	zhuan1 yong4
 專用品	1	zhuan1 yong4 pin3
 專用基金	1	zhuan1 yong4 ji1 jin1
@@ -49090,6 +49205,7 @@
 小題大作	8	xiao3 ti2 da4 zuo4
 小題大做	4	xiao3 ti2 da4 zuo4
 小題目	0	xiao3 ti2 mu4
+小額	0	xiao3 e2
 小風	3	xiao3 feng1
 小飛俠	26	xiao3 fei1 xia2
 小食	9	xiao3 shi2
@@ -49783,6 +49899,7 @@
 屏中	10	ping2 zhong1
 屏北高中	0	ping2 bei3 gao1 zhong1
 屏商	0	ping2 shang1
+屏大	0	ping2 da4
 屏女	1	ping2 nu3
 屏工	1	ping2 gong1
 屏息	14	bing3 xi2
@@ -49805,7 +49922,9 @@
 屏榮高中	0	ping2 rong2 gao1 zhong1
 屏氣	6	bing3 qi4
 屏氣凝神	5	bing3 qi4 ning2 shen2
+屏科	0	ping2 ke1
 屏科大	4	ping2 ke1 da4
+屏科實中	0	ping2 ke1 shi2 zhong1
 屏絕	0	bing3 jue2
 屏縣	17	ping2 xian4
 屏蔽	14	ping2 bi4
@@ -50465,10 +50584,13 @@
 崆峒	0	kong1 tong2
 崇	926	chong2
 崇仁	10	chong2 ren2
+崇仁醫專	0	chong2 ren2 yi1 zhuan1
 崇佑	1	chong2 you4
 崇佑企專	0	chong2 you4 qi4 zhuan1
 崇信	6	chong2 xin4
 崇光	12	chong2 guang1
+崇右	0	chong2 you4
+崇右影藝	0	chong2 you4 ying3 yi4
 崇和國小	0	chong2 he2 guo2 xiao3
 崇奉	2	chong2 feng4
 崇實高工	0	chong2 shi2 gao1 gong1
@@ -51450,6 +51572,7 @@
 巴爾的摩	11	ba1 er3 di4 mo2
 巴爾的摩隊	1	ba1 er3 di4 mo2 dui4
 巴結	20	ba1 jie2
+巴菲特	0	ba1 fei1 te4
 巴裡	4	ba1 li3
 巴西	425	ba1 xi1
 巴西人	58	ba1 xi1 ren2
@@ -52789,6 +52912,7 @@
 幻象戰機	3	huan4 xiang4 zhan4 ji1
 幼	1555	you4
 幼兒	235	you4 er2
+幼兒園	0	you4 er2 yuan2
 幼兒教育	10	you4 er2 jiao4 yu4
 幼兒教育券	3	you4 er2 jiao4 yu4 quan4
 幼兒期	2	you4 er2 qi2
@@ -52803,6 +52927,7 @@
 幼年時代	0	you4 nian2 shi2 dai4
 幼年時期	1	you4 nian2 shi2 qi2
 幼年期	1	you4 nian2 qi2
+幼幼班	0	you4 you4 ban1
 幼幼社	2	you4 you4 she4
 幼弱	1	you4 ruo4
 幼教	61	you4 jiao4
@@ -53240,6 +53365,7 @@
 底圖	7	di3 tu2
 底土	2	di3 tu3
 底墊	0	di3 dian4
+底妝	0	di3 zhuang1
 底子	23	di3 zi5
 底定	36	di3 ding4
 底層	101	di3 ceng2
@@ -53485,6 +53611,7 @@
 康德	44	kang1 de2
 康德黎	0	kang1 de2 li2
 康明杉	0	kang1 ming2 shan1
+康是美	0	kang1 shi4 mei3
 康有為	5	kang1 you3 wei2
 康樂	30	kang1 le4
 康樂活動	0	kang1 le4 huo2 dong4
@@ -55059,6 +55186,8 @@
 彰化肉圓	2	zhang1 hua4 rou4 yuan2
 彰化銀行	5	zhang1 hua4 yin2 hang2
 彰女	1	zhang1 nu3
+彰師	0	zhang1 shi1
+彰師大	0	zhang1 shi1 da4
 彰德	0	zhang1 de2
 彰明	0	zhang1 ming2
 彰明較著	0	zhang1 ming2 jiao4 zhu4
@@ -55558,6 +55687,7 @@
 後梁太祖	0	hou4 liang2 tai4 zu3
 後樂園	5	hou4 le4 yuan2
 後樑	0	hou4 liang2
+後標	0	hou4 biao1
 後橋	0	hou4 qiao2
 後步	2	hou4 bu4
 後段	33	hou4 duan4
@@ -56117,6 +56247,7 @@
 復興南路	8	fu4 xing1 nan2 lu4
 復興商工	6	fu4 xing1 shang1 gong1
 復興基地	0	fu4 xing1 ji1 di4
+復興實中	0	fu4 xing1 shi2 zhong1
 復興島	0	fu4 xing1 dao3
 復興崗	1	fu4 xing1 gang1
 復興嶼	0	fu4 xing1 yu3
@@ -56352,6 +56483,7 @@
 德政	18	de2 zheng4
 德文	69	de2 wen2
 德文系	4	de2 wen2 xi4
+德明	0	de2 ming2
 德明商專	0	de2 ming2 shang1 zhuan1
 德明商業	0	de2 ming2 shang1 ye4
 德智體	1	de2 zhi4 ti3
@@ -59028,7 +59160,7 @@
 愍	1	min3
 愎	3	bi4
 愎過自用	0	bi4 guo4 zi4 yong4
-意	27269	yi5
+意	27269	ye4
 意下	17	yi4 xia4
 意下如何	0	yi4 xia4 ru2 he2
 意中人	3	yi4 zhong1 ren2
@@ -59491,6 +59623,7 @@
 慈悲	111	ci2 bei1
 慈悲為懷	3	ci2 bei1 wei2 huai2
 慈惠	7	ci2 hui4
+慈惠醫專	0	ci2 hui4 yi1 zhuan1
 慈愛	26	ci2 ai4
 慈文國中	0	ci2 wen2 guo2 zhong1
 慈母	24	ci2 mu3
@@ -60403,6 +60536,7 @@
 成像	39	cheng2 xiang4
 成全	72	cheng2 quan2
 成分	378	cheng2 fen4
+成分股	0	cheng2 fen4 gu3
 成功	2497	cheng2 gong1
 成功之道	1	cheng2 gong1 zhi1 dao4
 成功大學	39	cheng2 gong1 da4 xue2
@@ -62511,6 +62645,7 @@
 技法	80	ji4 fa3
 技癢	7	ji4 yang3
 技窮	3	ji4 qiong2
+技職	0	ji4 zhi2
 技職學校	1	ji4 zhi2 xue2 xiao4
 技職教育	37	ji4 zhi2 jiao4 yu4
 技能	289	ji4 neng2
@@ -62553,6 +62688,7 @@
 抄寫	37	chao1 xie3
 抄寫員	2	chao1 xie3 yuan2
 抄小路	2	chao1 xiao3 lu4
+抄底	0	chao1 di3
 抄後路	0	chao1 hou4 lu4
 抄截	9	chao1 jie2
 抄手	1	chao1 shou3
@@ -62762,6 +62898,7 @@
 投回	0	tou2 hui2
 投在	3	tou2 zai4
 投報	6	tou2 bao4
+投報率	0	tou2 bao4 lu4
 投契	4	tou2 qi4
 投奔	22	tou2 ben1
 投奔自由	3	tou2 ben1 zi4 you2
@@ -63271,6 +63408,7 @@
 抵債	0	di3 zhai4
 抵償	2	di3 chang2
 抵充	1	di3 chong1
+抵免	0	di3 mian3
 抵到	1	di3 dao4
 抵制	115	di3 zhi4
 抵去	0	di3 qu4
@@ -64739,6 +64877,7 @@
 指給	12	zhi3 gei3
 指縫	4	zhi3 feng4
 指縫間	1	zhi3 feng4 jian1
+指考	0	zhi3 kao3
 指考中心	0	zhi3 kao3 zhong1 xin1
 指腹為婚	0	zhi3 fu4 wei2 hun1
 指著	34	zhi3 zhe5
@@ -67092,6 +67231,7 @@
 換季	12	huan4 ji4
 換學	16	huan4 xue2
 換守	1	huan4 shou3
+換宿	0	huan4 su4
 換對	6	huan4 dui4
 換屋	3	huan4 wu1
 換工	25	huan4 gong1
@@ -68194,6 +68334,7 @@
 撕成	3	si1 cheng2
 撕打	0	si1 da3
 撕掉	7	si1 diao4
+撕榜	0	si1 bang3
 撕毀	7	si1 hui3
 撕爛	0	si1 lan4
 撕破	9	si1 po4
@@ -70261,11 +70402,14 @@
 敍	0	xu4
 敎	0	jiao4
 敏	1694	min3
+敏實	0	min3 shi2
 敏惠	7	min3 hui4
+敏惠醫專	0	min3 hui4 yi1 zhuan1
 敏感	393	min3 gan3
 敏感度	36	min3 gan3 du4
 敏感性	19	min3 gan3 xing4
 敏感的	45	min3 gan3 de5
+敏感肌	0	min3 gan3 ji1
 敏感詞	1	min3 gan3 ci2
 敏慧	1	min3 hui4
 敏捷	38	min3 jie2
@@ -70549,11 +70693,13 @@
 教條	49	jiao4 tiao2
 教條主義	4	jiao4 tiao2 zhu3 yi4
 教條式	4	jiao4 tiao2 shi4
+教檢	0	jiao1 jian3
 教權	31	jiao4 quan2
 教民	13	jiao4 min2
 教法	42	jiao4 fa3
 教派	41	jiao4 pai4
 教父	36	jiao4 fu4
+教甄	0	jiao1 zhen1
 教的	229	jiao1 de5
 教皇	18	jiao4 huang2
 教皇新堡	0	jiao4 huang2 xin1 bao3
@@ -70626,6 +70772,7 @@
 教過去	0	jiao1 guo4 qu4
 教錯	2	jiao1 cuo4
 教長	14	jiao4 zhang3
+教院	0	jiao4 yuan4
 教鞭	7	jiao4 bian1
 教頭	16	jiao4 tou2
 教養	155	jiao4 yang3
@@ -71195,6 +71342,7 @@
 數位典藏計畫	39	shu4 wei4 dian3 cang2 ji4 hua4
 數位化	212	shu4 wei4 hua4
 數位器	1	shu4 wei4 qi4
+數位實中	0	shu4 wei4 shi2 zhong1
 數位差距	1	shu4 wei4 cha1 ju4
 數位式	22	shu4 wei4 shi4
 數位影音	11	shu4 wei4 ying3 yin1
@@ -71498,6 +71646,7 @@
 文筆流暢	0	wen2 bi3 liu2 chang4
 文筆簡潔	0	wen2 bi3 jian3 jie2
 文籍	2	wen2 ji2
+文組	0	wen2 zu3
 文縐縐	3	wen2 zhou4 zhou4
 文義	10	wen2 yi4
 文聖	8	wen2 sheng4
@@ -71816,6 +71965,7 @@
 新光三越百貨	5	xin1 guang1 san1 yue4 bai3 huo4
 新光人壽	38	xin1 guang1 ren2 shou4
 新光國中	0	xin1 guang1 guo2 zhong1
+新光金	0	xin1 guang1 jin1
 新內閣	61	xin1 nei4 ge2
 新八拉麵	5	xin1 ba1 la1 mian4
 新公司	20	xin1 gong1 si1
@@ -71976,6 +72126,7 @@
 新成分	1	xin1 cheng2 fen1
 新成員	6	xin1 cheng2 yuan2
 新成立	36	xin1 cheng2 li4
+新戶	0	xin1 hu4
 新房	18	xin1 fang2
 新房子	4	xin1 fang2 zi5
 新手	127	xin1 shou3
@@ -72092,6 +72243,7 @@
 新生盃	4	xin1 sheng1 bei1
 新生訓練	7	xin1 sheng1 xun4 lian4
 新生路	1	xin1 sheng1 lu4
+新生醫專	0	xin1 sheng1 yi1 zhuan1
 新生館	2	xin1 sheng1 guan3
 新產品	76	xin1 chan3 pin3
 新產物	1	xin1 chan3 wu4
@@ -73000,6 +73152,8 @@
 日立	34	ri4 li4
 日籍	39	ri4 ji2
 日籍人士	0	ri4 ji2 ren2 shi4
+日系	0	ri4 xi4
+日經	0	ri4 jing1
 日耳曼	17	ri4 er3 man4
 日耳曼人	6	ri4 er3 man4 ren2
 日職	0	ri4 zhi2
@@ -73072,6 +73226,7 @@
 早借	0	zao3 jie4
 早借早還	0	zao3 jie4 zao3 huan2
 早先	47	zao3 xian1
+早八	0	zao3 ba1
 早出	26	zao3 chu1
 早出晚歸	12	zao3 chu1 wan3 gui1
 早到	41	zao3 dao4
@@ -73378,6 +73533,7 @@
 明教	16	ming2 jiao4
 明文	276	ming2 wen2
 明文規定	47	ming2 wen2 gui1 ding4
+明新	0	ming2 xin1
 明新工專	0	ming2 xin1 gong1 zhuan1
 明斷	1	ming2 duan4
 明斷是非	0	ming2 duan4 shi4 fei1
@@ -73645,6 +73801,7 @@
 星子	4	xing1 zi5
 星宇	0	xing1 yu3
 星宿	4	xing1 su4
+星展	0	xing1 zhan3
 星島日報	2	xing1 dao3 ri4 bao4
 星巴克	128	xing1 ba1 ke4
 星幣	1	xing1 bi4
@@ -74347,6 +74504,7 @@
 景德鎮	18	jing3 de2 zhen4
 景慕	1	jing3 mu4
 景教	1	jing3 jiao4
+景文	0	jing3 wen2
 景氣	877	jing3 qi4
 景氣對策信號	9	jing3 qi4 dui4 ce4 xin4 hao4
 景氣領先指標	9	jing3 qi4 ling3 xian1 zhi3 biao1
@@ -74591,6 +74749,7 @@
 暗暝	0	an4 ming2
 暗殺	33	an4 sha1
 暗沈沈	3	an4 chen2 chen2
+暗沉	0	an4 chen2
 暗泣	1	an4 qi4
 暗流	6	an4 liu2
 暗淡	14	an4 dan4
@@ -74696,7 +74855,9 @@
 暥	0	yan4
 暦	0	li4
 暨	379	ji4
+暨南	0	ji4 nan2
 暨南大學	10	ji4 nan2 da4 xue2
+暨大	0	ji4 da4
 暨大附中	0	ji4 da4 fu4 zhong1
 暩	0	gui4
 暪	1	men3
@@ -75187,6 +75348,7 @@
 書學	2	shu1 xue2
 書家	2	shu1 jia1
 書富五車	0	shu1 fu4 wu3 ju1
+書審	0	shu1 shen3
 書寫	229	shu1 xie3
 書寫能力	0	shu1 xie3 neng2 li4
 書局	162	shu1 ju2
@@ -75239,6 +75401,8 @@
 書籤	74	shu1 qian1
 書經	6	shu1 jing1
 書聖	2	shu1 sheng4
+書背	0	shu1 bei4
+書脊	0	shu1 ji3
 書舖	0	shu1 pu4
 書蟲	1	shu1 chong2
 書蠹	0	shu1 du4
@@ -75701,6 +75865,8 @@
 月底止	32	yue4 di3 zhi3
 月形	5	yue4 xing2
 月息	2	yue4 xi2
+月收	0	yue4 shou1
+月收入	0	yue4 shou1 ru4
 月明	9	yue4 ming2
 月明星稀	1	yue4 ming2 xing1 xi1
 月是故鄉明	0	yue4 shi4 gu4 xiang1 ming2
@@ -77569,6 +77735,7 @@
 東家	24	dong1 jia1
 東家效顰	0	dong1 jia1 xiao4 pin2
 東家長西家短	0	dong1 jia1 chang2 xi1 jia1 duan3
+東專	0	dong1 zhuan1
 東尼	903	dong1 ni2
 東山	54	dong1 shan1
 東山之臥	0	dong1 shan1 zhi1 wo4
@@ -78767,6 +78934,7 @@
 栟	0	bing1
 栠	0	ren3
 校	12139	xiao4
+校內	0	xiao4 nei4
 校刊	21	xiao4 kan1
 校刊社	5	xiao4 kan1 she4
 校勘	3	jiao4 kan1
@@ -78779,8 +78947,10 @@
 校區外	0	xiao4 qu1 wai4
 校友	148	xiao4 you3
 校友會	33	xiao4 you3 hui4
+校友證	0	xiao4 you3 zheng4
 校史	11	xiao4 shi3
 校史館	4	xiao4 shi3 guan3
+校名	0	xiao4 ming2
 校園	1294	xiao4 yuan2
 校園倫理	0	xiao4 yuan2 lun2 li3
 校址	10	xiao4 zhi3
@@ -78795,6 +78965,7 @@
 校工	6	xiao4 gong1
 校徽	9	xiao4 hui1
 校慶	49	xiao4 qing4
+校排	0	xiao4 pai2
 校改	6	jiao4 gai3
 校方	467	xiao4 fang1
 校旗	2	xiao4 qi2
@@ -78816,6 +78987,7 @@
 校訂	0	jiao4 ding4
 校訂本	0	jiao4 ding4 ben3
 校訂者	0	jiao4 ding4 zhe3
+校計中	0	xiao4 ji4 zhong1
 校訓	7	xiao4 xun4
 校警	8	xiao4 jing3
 校警隊	1	xiao4 jing3 dui4
@@ -80876,6 +81048,7 @@
 樹	4032	shu4
 樹下	41	shu4 xia4
 樹人	15	shu4 ren2
+樹人醫專	0	shu4 ren2 yi1 zhuan1
 樹倒猢猻散	2	shu4 dao3 hu2 sun1 san4
 樹叢	35	shu4 cong2
 樹名	2	shu4 ming2
@@ -82097,6 +82270,7 @@
 止怒	0	zhi3 nu4
 止息	11	zhi3 xi2
 止戈為武	0	zhi3 ge1 wei2 wu3
+止損	0	zhi3 sun3
 止於	93	zhi3 yu2
 止於至善	4	zhi3 yu2 zhi4 shan4
 止步	14	zhi3 bu4
@@ -82151,6 +82325,7 @@
 正位	4	zheng4 wei4
 正使	6	zheng4 shi3
 正來	8	zheng4 lai2
+正修	0	zheng4 xiu1
 正修工專	0	zheng4 xiu1 gong1 zhuan1
 正修科大	0	zheng4 xiu1 ke1 da4
 正值	41	zheng4 zhi2
@@ -85067,6 +85242,7 @@
 永存不朽	0	yong3 cun2 bu4 xiu3
 永安	48	yong3 an1
 永安區	0	yong3 an1 qu1
+永安實中	0	yong3 an1 shi2 zhong1
 永安鄉	2	yong3 an1 xiang1
 永定	5	yong3 ding4
 永定河	2	yong3 ding4 he2
@@ -85104,6 +85280,7 @@
 永興	10	yong3 xing1
 永訣	6	yong3 jue2
 永誌不忘	1	yong3 zhi4 bu4 wang4
+永豐	0	yong3 feng1
 永豐艦	1	yong3 feng1 jian4
 永辭	0	yong3 ci2
 永達工專	1	yong3 da2 gong1 zhuan1
@@ -86761,6 +86938,7 @@
 法語	24	fa4 yu3
 法語區	1	fa4 yu3 qu1
 法語系	0	fa4 yu3 xi4
+法說會	0	fa3 shuo1 hui4
 法警	11	fa3 jing3
 法身	3	fa3 shen1
 法軍	10	fa4 jun1
@@ -86840,6 +87018,7 @@
 泡水	21	pao4 shui3
 泡水車	3	pao4 shui3 che1
 泡沫	83	pao4 mo4
+泡沫化	0	pao4 mo4 hua4
 泡沫澡	1	pao4 mo4 zao3
 泡沫紅茶	8	pao4 mo4 hong2 cha2
 泡沫紅茶店	4	pao4 mo4 hong2 cha2 dian4
@@ -88270,6 +88449,7 @@
 海外學人	2	hai3 wai4 xue2 ren2
 海外民運	5	hai3 wai4 min2 yun4
 海外版	8	hai3 wai4 ban3
+海大	0	hai3 da4
 海天一色	2	hai3 tian1 yi2 se4
 海委會	0	hai3 wei3 hui4
 海專	4	hai3 zhuan1
@@ -89571,6 +89751,7 @@
 清	10432	qing1
 清一色	35	qing1 yi1 se4
 清了	25	qing1 le5
+清交	0	qing1 jiao1
 清交小徑	2	qing1 jiao1 xiao3 jing4
 清亮	9	qing1 liang4
 清人	14	qing1 ren2
@@ -89850,6 +90031,7 @@
 減肥藥	34	jian3 fei2 yao4
 減肥餐	2	jian3 fei2 can1
 減胖	1	jian3 pang4
+減脂	0	jian3 zhi1
 減至	25	jian3 zhi4
 減色	1	jian3 se4
 減薪	29	jian3 xin1
@@ -89862,6 +90044,7 @@
 減速器	1	jian3 su4 qi4
 減速慢行	2	jian3 su4 man4 xing2
 減速運動	0	jian3 su4 yun4 dong4
+減重	0	jian3 zhong4
 減量	39	jian3 liang4
 減金	1	jian3 jin1
 減除	5	jian3 chu2
@@ -91084,6 +91267,7 @@
 滿目瘡痍	11	man3 mu4 chuang1 yi2
 滿眼	12	man3 yan3
 滿紙荒唐言	0	man3 zhi3 huang1 tang2 yan2
+滿級分	0	man3 ji2 fen1
 滿肚子	3	man3 du4 zi5
 滿腔	11	man3 qiang1
 滿腔熱情	1	man3 qiang1 re4 qing2
@@ -91318,6 +91502,7 @@
 演繹出	3	yan3 yi4 chu1
 演義	24	yan3 yi4
 演習	224	yan3 xi2
+演習課	0	yan3 xi2 ke4
 演色	5	yan3 se4
 演著	35	yan3 zhe5
 演藝	284	yan3 yi4
@@ -91855,6 +92040,7 @@
 澎湖縣	102	peng2 hu2 xian4
 澎湖縣政府	11	peng2 hu2 xian4 zheng4 fu3
 澎湖群島	14	peng2 hu2 qun2 dao3
+澎科	0	peng2 ke1
 澎科大	0	peng2 ke1 da4
 澎縣	1	peng1 xian4
 澎防部	0	peng2 fang2 bu4
@@ -92060,6 +92246,7 @@
 濕季	1	shi1 ji4
 濕度	45	shi1 du4
 濕度表	0	shi1 du4 biao3
+濕敷	0	shi1 fu1
 濕氣	6	shi1 qi4
 濕涼	1	shi1 liang2
 濕淋淋	10	shi1 lin2 lin2
@@ -92827,6 +93014,7 @@
 炒絲瓜	0	chao3 si1 gua1
 炒羊肉	11	chao3 yang2 rou4
 炒肉絲	2	chao3 rou4 si1
+炒股	0	chao3 gu3
 炒股票	4	chao3 gu3 piao4
 炒花枝	0	chao3 hua1 zhi1
 炒花椰菜	0	chao3 hua1 ye2 cai4
@@ -93826,6 +94014,7 @@
 無病	4	wu2 bing4
 無病一身輕	0	wu2 bing4 yi1 shen1 qing1
 無病呻吟	4	wu2 bing4 shen1 yin2
+無痕	0	wu2 hen2
 無痛分娩	9	wu2 tong4 fen1 wan3
 無的放矢	2	wu2 di4 fang4 shi3
 無益	28	wu2 yi4
@@ -94224,6 +94413,7 @@
 煙灰色	1	yan1 hui1 se4
 煙煤	0	yan1 mei2
 煙燻	9	yan1 xun1
+煙燻妝	0	yan1 xun1 zhuang1
 煙癮	9	yan1 yin3
 煙盒	1	yan1 he2
 煙筒	2	yan1 tong3
@@ -96266,6 +96456,7 @@
 特殊教育	41	te4 shu1 jiao4 yu4
 特殊教育學校	8	te4 shu1 jiao4 yu4 xue2 xiao4
 特殊教育系	1	te4 shu1 jiao4 yu4 xi4
+特殊選才	0	te4 shu1 xuan3 cai2
 特洛伊	7	te4 luo4 yi1
 特洛伊城	4	te4 luo4 yi1 cheng2
 特派	24	te4 pai4
@@ -98114,12 +98305,14 @@
 班固	50	ban1 gu4
 班圖	0	ban1 tu2
 班子	20	ban1 zi5
+班導	0	ban1 dao3
 班導師	10	ban1 dao3 shi1
 班尼頓	4	ban1 ni2 dun4
 班師	4	ban1 shi1
 班師回朝	1	ban1 shi1 hui2 chao2
 班底	41	ban1 di3
 班彪	14	ban1 biao1
+班排	0	ban1 pai2
 班數	5	ban1 shu4
 班旗	0	ban1 qi2
 班昭	11	ban1 zhao1
@@ -98287,6 +98480,7 @@
 球狀	19	qiu2 zhuang4
 球王	41	qiu2 wang2
 球竿	1	qiu2 gan1
+球經	0	qiu2 jing1
 球網	29	qiu2 wang3
 球芽	0	qiu2 ya2
 球莖	3	qiu2 jing1
@@ -98393,6 +98587,7 @@
 理短	0	li3 duan3
 理科	40	li3 ke1
 理科大學	0	li3 ke1 da4 xue2
+理組	0	li3 zu3
 理虧	3	li3 kui1
 理虧心虛	0	li3 kui1 xin1 xu1
 理解	834	li3 jie3
@@ -99596,6 +99791,7 @@
 產地證明	2	chan3 di4 zheng4 ming2
 產婆	1	chan3 po2
 產婦	47	chan3 fu4
+產學	0	chan3 xue2
 產官學	53	chan3 guan1 xue2
 產床	2	chan3 chuang2
 產後	22	chan3 hou4
@@ -99620,6 +99816,7 @@
 產生器	36	chan3 sheng1 qi4
 產界	9	chan3 jie4
 產發署	0	chan3 fa1 shu3
+產碩	0	chan3 shuo4
 產科	66	chan3 ke1
 產科醫生	2	chan3 ke1 yi1 sheng1
 產米	3	chan3 mi3
@@ -100032,6 +100229,7 @@
 男客	2	nan2 ke4
 男客人	1	nan2 ke4 ren2
 男家	3	nan2 jia1
+男宿	0	nan2 su4
 男尊女卑	2	nan2 zun1 nu3 bei1
 男屍	3	nan2 shi1
 男工	1	nan2 gong1
@@ -100296,6 +100494,7 @@
 畢卡索	66	bi4 ka3 suo3
 畢恆達	3	bi4 heng2 da2
 畢恭畢敬	4	bi4 gong1 bi4 jing4
+畢旅	0	bi4 lu3
 畢昇	1	bi4 sheng1
 畢業	1415	bi4 ye4
 畢業典禮	44	bi4 ye4 dian3 li3
@@ -101099,6 +101298,8 @@
 痗	2	mei4
 痘	80	dou4
 痘子	3	dou4 zi5
+痘疤	0	dou4 ba1
+痘痘	0	dou4 dou4
 痘瘡	0	dou4 chuang1
 痘苗	0	dou4 miao2
 痙	32	jing4
@@ -102276,6 +102477,7 @@
 百折不撓	0	bai3 zhe2 bu4 nao2
 百折不磨	0	bai3 zhe2 bu4 mo2
 百挫不折	0	bai3 cuo4 bu4 zhe2
+百搭	0	bai3 da1
 百摺裙	1	bai3 zhe2 qun2
 百日	15	bai3 ri4
 百日咳	6	bai3 ri4 ke2
@@ -102575,6 +102777,7 @@
 皮相	4	pi2 xiang4
 皮相之士	0	pi2 xiang4 zhi1 shi4
 皮破血流	2	pi2 po4 xie3 liu2
+皮秒	0	pi2 miao3
 皮笑肉不笑	0	pi2 xiao4 rou4 bu4 xiao4
 皮筏	0	pi2 fa2
 皮箱	12	pi2 xiang1
@@ -103097,6 +103300,7 @@
 目斗嶼	9	mu4 dou3 yu3
 目染耳濡	0	mu4 ran3 er3 ru2
 目標	2258	mu4 biao1
+目標價	0	mu4 biao1 jia4
 目標點	1	mu4 biao1 dian3
 目次	8	mu4 ci4
 目測	9	mu4 ce4
@@ -103346,6 +103550,7 @@
 相仿	21	xiang1 fang3
 相伴	24	xiang1 ban4
 相似	226	xiang1 si4
+相似度	0	xiang1 si4 du4
 相似形	0	xiang1 si4 xing2
 相位	4	xiang4 wei4
 相位差	0	xiang4 wei4 cha1
@@ -104180,11 +104385,14 @@
 眼前	480	yan3 qian2
 眼前一亮	1	yan3 qian2 yi2 liang4
 眼力	14	yan3 li4
+眼周	0	yan3 zhou1
 眼圈	38	yan3 quan1
 眼外肌	2	yan3 wai4 ji1
+眼妝	0	yan3 zhuang1
 眼孔	1	yan3 kong3
 眼孔如豆	0	yan3 kong3 ru2 dou4
 眼尖	9	yan3 jian1
+眼尾	0	yan3 wei3
 眼屎	0	yan3 shi3
 眼岔	0	yan3 cha4
 眼巴巴	6	yan3 ba1 ba1
@@ -104277,6 +104485,7 @@
 眼鏡盒	0	yan3 jing4 he2
 眼鏡蛇	13	yan3 jing4 she2
 眼霜	0	yan3 shuang1
+眼頭	0	yan3 tou2
 眼高手低	10	yan3 gao1 shou3 di1
 眼高手拙	0	yan3 gao1 shou3 zhuo2
 眼高手生	0	yan3 gao1 shou3 sheng1
@@ -105324,6 +105533,7 @@
 研商	111	yan2 shang1
 研成	1	yan2 cheng2
 研擬	338	yan2 ni3
+研替	0	yan2 ti4
 研杵	0	yan2 chu3
 研析	13	yan2 xi1
 研查	0	yan2 cha2
@@ -105879,10 +106089,13 @@
 碧血黃花	1	bi4 xie3 huang2 hua1
 碨	0	wei1
 碩	762	shuo4
+碩博	0	shuo4 bo2
 碩博士	6	shuo4 bo2 shi4
+碩博士生	0	shuo4 bo2 shi4 sheng1
 碩士	424	shuo4 shi4
 碩士學位	13	shuo4 shi4 xue2 wei4
 碩士班	106	shuo4 shi4 ban1
+碩士生	0	shuo4 shi4 sheng1
 碩士級	2	shuo4 shi4 ji2
 碩壯	3	shuo4 zhuang4
 碩大	18	shuo4 da4
@@ -105896,8 +106109,11 @@
 碩果天留	0	shuo4 guo3 tian1 liu2
 碩果天遺	0	shuo4 guo3 tian1 yi2
 碩果猶存	0	shuo4 guo3 you2 cun2
+碩班	0	shuo4 ban1
+碩畢	0	shuo4 bi4
 碩老	0	shuo4 lao3
 碩言	1	shuo4 yan2
+碩論	0	shuo4 lun4
 碪	0	zhen1
 碫	0	duan4
 碬	0	xia2
@@ -106482,6 +106698,7 @@
 社群中	14	she4 qun2 zhong1
 社花	0	she4 hua1
 社裡	5	she4 li3
+社課	0	she4 ke4
 社論	59	she4 lun4
 社論主筆	0	she4 lun4 zhu3 bi3
 社運	130	she4 yun4
@@ -107366,7 +107583,9 @@
 私家偵探	1	si1 jia1 zhen1 tan4
 私家車	5	si1 jia1 che1
 私家轎車	0	si1 jia1 jiao4 che1
+私密	0	si1 mi4
 私密的	18	si1 mi4 de5
+私密處	0	si1 mi4 chu4
 私密金鑰	2	si1 mi4 jin1 yao4
 私帶	0	si1 dai4
 私底下	62	si1 di3 xia4
@@ -107561,6 +107780,7 @@
 科學教育館	12	ke1 xue2 jiao4 yu4 guan3
 科學方法	15	ke1 xue2 fang1 fa3
 科學時代	0	ke1 xue2 shi2 dai4
+科學班	0	ke1 xue2 ban1
 科學界	24	ke1 xue2 jie4
 科學的	101	ke1 xue2 de5
 科學知識	21	ke1 xue2 zhi1 shi4
@@ -108477,6 +108697,7 @@
 空名額	0	kong1 ming2 e2
 空喊	0	kong1 han3
 空喊一聲	0	kong1 han3 yi4 sheng1
+空單	0	kong1 dan1
 空囊如洗	0	kong1 nang2 ru2 xi3
 空囊羞澀	0	kong1 nang2 xiu1 se4
 空在	6	kong1 zai4
@@ -108723,6 +108944,7 @@
 穿插	40	chuan1 cha1
 穿插在	2	chuan1 cha1 zai4
 穿插著	2	chuan1 cha1 zhe5
+穿搭	0	chuan1 da1
 穿梭	134	chuan1 suo1
 穿梭外交	1	chuan1 suo1 wai4 jiao1
 穿梭轟炸	0	chuan1 suo1 hong1 zha4
@@ -109509,6 +109731,7 @@
 竹內	6	zhu2 nei4
 竹北	49	zhu2 bei3
 竹北國中	0	zhu2 bei3 guo2 zhong1
+竹北實中	0	zhu2 bei3 shi2 zhong1
 竹北市	16	zhu2 bei3 shi4
 竹南	52	zhu2 nan2
 竹南國中	0	zhu2 nan2 guo2 zhong1
@@ -109558,6 +109781,7 @@
 竹田	0	zhu2 tian2
 竹田鄉	8	zhu2 tian2 xiang1
 竹科	0	zhu2 ke1
+竹科實中	0	zhu2 ke1 shi2 zhong1
 竹竿	43	zhu2 gan1
 竹笠	5	zhu2 li4
 竹筍	60	zhu2 sun3
@@ -110309,6 +110533,7 @@
 答錄機	12	da2 lu4 ji1
 答錯	17	da2 cuo4
 答非所問	0	da2 fei1 suo3 wen4
+答題	0	da2 ti2
 筕	0	hang2
 策	6526	ce4
 策劃	159	ce4 hua4
@@ -110571,6 +110796,7 @@
 管道工程	0	guan3 dao4 gong1 cheng2
 管銷費	6	guan3 xiao1 fei4
 管閒事	17	guan3 xian2 shi4
+管院	0	guan3 yuan4
 管領	3	guan3 ling3
 管風琴	15	guan3 feng1 qin2
 管飽	0	guan3 bao3
@@ -111004,6 +111230,7 @@
 簽到	17	qian1 dao4
 簽到簿	0	qian1 dao4 bu4
 簽到處	1	qian1 dao4 chu4
+簽博	0	qian1 bo2
 簽印	0	qian1 yin4
 簽名	206	qian1 ming2
 簽名球	2	qian1 ming2 qiu2
@@ -111644,6 +111871,7 @@
 精英	211	jing1 ying1
 精華	157	jing1 hua2
 精華區	30	jing1 hua2 qu1
+精華液	0	jing1 hua2 yi4
 精蟲	27	jing1 chong2
 精衛	6	jing1 wei4
 精衛塞海	0	jing1 wei4 se4 hai3
@@ -111866,6 +112094,8 @@
 系列的	101	xi4 lie4 de5
 系列賽	0	xi4 lie4 sai4
 系學會	16	xi4 xue2 hui4
+系所	0	xi4 suo3
+系排	0	xi4 pai2
 系族	1	xi4 zu2
 系統	5479	xi4 tong3
 系統上線	1	xi4 tong3 shang4 xian4
@@ -111879,7 +112109,10 @@
 系統論	0	xi4 tong3 lun4
 系統負載	0	xi4 tong3 fu4 zai3
 系花	0	xi4 hua1
+系計中	0	xi4 ji4 zhong1
 系譜	9	xi4 pu3
+系辦	0	xi4 ban4
+系隊	0	xi4 dui4
 系館	44	xi4 guan3
 糼	0	you4
 糽	0	zheng3
@@ -112551,6 +112784,7 @@
 級任	24	ji2 ren4
 級任導師	0	ji2 ren4 dao3 shi1
 級任老師	2	ji2 ren4 lao3 shi1
+級分	0	ji2 fen1
 級別	8	ji2 bie2
 級差地租	0	ji2 cha1 di4 zu1
 級數	26	ji2 shu4
@@ -113645,6 +113879,7 @@
 經濟部統計處	1	jing1 ji4 bu4 tong3 ji4 chu4
 經濟部長	93	jing1 ji4 bu4 zhang3
 經濟面	25	jing1 ji4 mian4
+經濟體	0	jing1 ji4 ti3
 經營	2266	jing1 ying2
 經營不善	9	jing1 ying2 bu2 shan4
 經營權	40	jing1 ying2 quan2
@@ -114630,6 +114865,7 @@
 縮手	7	suo1 shou3
 縮手旁觀	0	suo1 shou3 pang2 guan1
 縮手縮腳	0	suo1 shou3 suo1 jiao3
+縮排	0	suo1 pai2
 縮放	6	suo1 fang4
 縮放自如	0	suo1 fang4 zi4 ru2
 縮水	80	suo1 shui3
@@ -115112,6 +115348,7 @@
 繳掉	1	jiao3 diao4
 繳械	5	jiao3 xie4
 繳款	16	jiao3 kuan3
+繳清	0	jiao3 qing1
 繳獲	0	jiao3 huo4
 繳白卷	1	jiao3 bai2 juan4
 繳稅	50	jiao3 shui4
@@ -115781,6 +116018,7 @@
 美名	27	mei3 ming2
 美味	184	mei3 wei4
 美味可口	3	mei3 wei4 ke3 kou3
+美和	0	mei3 he2
 美和護專	0	mei3 he2 hu4 zhuan1
 美商	76	mei3 shang1
 美善	4	mei3 shan4
@@ -115871,8 +116109,11 @@
 美濃粄條	0	mei3 nong2 ban3 tiao2
 美濃紙傘	0	mei3 nong2 zhi3 san3
 美玉	17	mei3 yu4
+美甲	0	mei3 jia3
+美甲師	0	mei3 jia3 shi1
 美男子	8	mei3 nan2 zi3
 美男計	1	mei3 nan2 ji4
+美白	0	mei3 bai2
 美的	325	mei3 de5
 美目	7	mei3 mu4
 美眷	2	mei3 juan4
@@ -116035,6 +116276,7 @@
 群架	8	qun2 jia4
 群毆	2	qun2 ou1
 群生	10	qun2 sheng1
+群益	0	qun2 yi4
 群眾	321	qun2 zhong4
 群眾心理	0	qun2 zhong4 xin1 li3
 群眾性	2	qun2 zhong4 xing4
@@ -116119,6 +116361,7 @@
 義子	2	yi4 zi3
 義學	19	yi4 xue2
 義學國中	3	yi4 xue2 guo2 zhong1
+義守	0	yi4 shou3
 義守大學	5	yi4 shou3 da4 xue2
 義工	373	yi4 gong1
 義師	4	yi4 shi1
@@ -116952,6 +117195,7 @@
 考照	15	kao3 zhao4
 考生	384	kao3 sheng1
 考的	211	kao3 de5
+考科	0	kao3 ke1
 考究	18	kao3 jiu4
 考終正寢	0	kao3 zhong1 zheng4 qin3
 考績	79	kao3 ji1
@@ -117168,6 +117412,8 @@
 耕耘機	3	geng1 yun2 ji1
 耕耨	0	geng1 nou4
 耕莘	20	geng1 xin1
+耕莘專校	0	geng1 xin1 zhuan1 xiao4
+耕莘護專	0	geng1 xin1 hu4 zhuan1
 耕莘醫院	1	geng1 xin1 yi1 yuan4
 耕讀	4	geng1 du2
 耕農	30	geng1 nong2
@@ -117477,6 +117723,7 @@
 聖母峰	0	sheng4 mu3 feng1
 聖母瑪利亞	0	sheng4 mu3 ma3 li4 ya3
 聖母瑪麗亞	19	sheng4 mu3 ma3 li4 ya3
+聖母醫專	0	sheng4 mu3 yi1 zhuan1
 聖母院	13	sheng4 mu3 yuan4
 聖水	2	sheng4 shui3
 聖潔	14	sheng4 jie2
@@ -117485,6 +117732,7 @@
 聖火隊	14	sheng4 huo3 dui4
 聖相	0	sheng4 xiang4
 聖禮	1	sheng4 li3
+聖約翰	0	sheng4 yue1 han4
 聖經	123	sheng4 jing1
 聖經上	3	sheng4 jing1 shang4
 聖者	5	sheng4 zhe3
@@ -117693,6 +117941,7 @@
 聯席會議	14	lian2 xi2 hui4 yi4
 聯帶	0	lian2 dai4
 聯強國際	1	lian2 qiang2 guo2 ji4
+聯徵	0	lian2 zheng1
 聯想	232	lian2 xiang3
 聯想到	94	lian2 xiang3 dao4
 聯想力	2	lian2 xiang3 li4
@@ -118117,6 +118366,7 @@
 肉林酒池	0	rou4 lin2 jiu3 chi2
 肉柱	0	rou4 zhu4
 肉桂	16	rou4 gui4
+肉毒	0	rou4 du2
 肉毒桿菌	6	rou4 du2 gan3 jun4
 肉汁	23	rou4 zhi1
 肉湯	26	rou4 tang1
@@ -118303,9 +118553,11 @@
 股東會議	0	gu3 dong1 hui4 yi4
 股條	1	gu3 tiao2
 股權	75	gu3 quan2
+股民	0	gu3 min2
 股溝	3	gu3 gou1
 股災	18	gu3 zai1
 股王	3	gu3 wang2
+股神	0	gu3 shen2
 股票	694	gu3 piao4
 股票市場	16	gu3 piao4 shi4 chang3
 股票族	4	gu3 piao4 zu2
@@ -118489,6 +118741,8 @@
 育種	8	yu4 zhong3
 育肥	0	yu4 fei2
 育苗	9	yu4 miao2
+育英	0	yu4 ying1
+育英醫專	0	yu4 ying1 yi1 zhuan1
 育達	2	yu4 da2
 育雛	59	yu4 chu2
 育養	2	yu4 yang3
@@ -119653,6 +119907,7 @@
 膙	0	jiang3
 膚	941	fu1
 膚如凝脂	1	fu1 ru2 ning2 zhi1
+膚況	0	fu1 kuang4
 膚泛	0	fu1 fan4
 膚淺	46	fu1 qian3
 膚色	53	fu1 se4
@@ -120527,6 +120782,7 @@
 自立自強	14	zi4 li4 zi4 qiang2
 自約	3	zi4 yue1
 自組	30	zi4 zu3
+自結	0	zi4 jie2
 自絕	6	zi4 jue2
 自給	62	zi4 ji3
 自給有餘	0	zi4 ji3 you3 yu2
@@ -120815,6 +121071,7 @@
 致知	7	zhi4 zhi1
 致詞	122	zhi4 ci2
 致謝	37	zhi4 xie4
+致謝辭	0	zhi4 xie4 ci2
 致賀	3	zhi4 he4
 致贈	37	zhi4 zeng4
 致辭	18	zhi4 ci2
@@ -120825,8 +121082,11 @@
 臸	1	zhi4
 臹	0	xiu1
 臺	0	tai2
+臺中	0	tai2 zhong1
+臺中市	0	tai2 zhong1 shi4
 臺中縣	0	tai2 zhong1 xian4
 臺共	0	tai2 gong4
+臺北	0	tai2 bei3
 臺北地方法院	0	tai2 bei3 di4 fang1 fa3 yuan4
 臺北大學	0	tai2 bei3 da4 xue2
 臺北市	0	tai2 bei3 shi4
@@ -120839,11 +121099,20 @@
 臺北縣人	0	tai2 bei3 xian4 ren2
 臺北醫學院	0	tai2 bei3 yi1 xue2 yuan4
 臺北體院	0	tai2 bei3 ti3 yuan4
+臺南	0	tai2 nan2
+臺南市	0	tai2 nan2 shi4
 臺南縣	0	tai2 nan2 xian4
+臺南護專	0	tai2 nan2 hu4 zhuan1
 臺商	0	tai2 shang1
+臺大	0	tai2 da4
+臺師	0	tai2 shi1
+臺師大	0	tai2 shi1 da4
 臺東	0	tai2 dong1
 臺東市	0	tai2 dong1 shi4
 臺東縣	0	tai2 dong1 xian4
+臺清交	0	tai2 qing1 jiao1
+臺清交成	0	tai2 qing1 jiao1 cheng2
+臺清交成政	0	tai2 qing1 jiao1 cheng2 zheng4
 臺灣	0	tai2 wan1
 臺灣區	0	tai2 wan1 qu1
 臺灣區運動會	0	tai2 wan1 qu1 yun4 dong4 hui4
@@ -120859,9 +121128,14 @@
 臺灣關係法	0	tai2 wan1 guan1 xi4 fa3
 臺灣電力公司	0	tai2 wan1 dian4 li4 gong1 si1
 臺灣高等法院	0	tai2 wan1 gao1 deng3 fa3 yuan4
+臺科	0	tai2 ke1
+臺科大	0	tai2 ke1 da4
+臺藝大	0	tai2 yi4 da4
 臺西	0	tai2 xi1
 臺西鄉	0	tai2 xi1 xiang1
 臺鐵	0	tai2 tie3
+臺體	0	tai2 ti3
+臺體大	0	tai2 ti3 da4
 臻	93	zhen1
 臻於完善	0	zhen1 yu2 wan2 shan4
 臼	68	jiu4
@@ -120939,6 +121213,7 @@
 興味津津	0	xing4 wei4 jin1 jin1
 興國	51	xing1 guo2
 興國高中	0	xing1 guo2 gao1 zhong1
+興大	0	xing1 da4
 興奮	409	xing1 fen4
 興奮劑	16	xing1 fen4 ji4
 興學	11	xing1 xue2
@@ -121731,6 +122006,7 @@
 色膽包天	0	se4 dan3 bao1 tian1
 色舞眉飛	0	se4 wu3 mei2 fei1
 色藝	1	se4 yi4
+色號	0	se4 hao4
 色衰愛弛	0	se4 shuai1 ai4 chi2
 色調	95	se4 diao4
 色迷迷	1	se4 mi2 mi2
@@ -122250,6 +122526,7 @@
 芳	930	fang1
 芳名	3	fang1 ming2
 芳名錄	0	fang1 ming2 lu4
+芳和實中	0	fang1 he2 shi2 zhong1
 芳容	1	fang1 rong2
 芳心	19	fang1 xin1
 芳心無主	0	fang1 xin1 wu2 zhu3
@@ -122665,6 +122942,7 @@
 英美兩國	11	ying1 mei3 liang3 guo2
 英翻中	5	ying1 fan1 zhong1
 英聯邦	0	ying1 lian2 bang1
+英聽	0	ying1 ting1
 英英	3	ying1 ying1
 英英字典	0	ying1 ying1 zi4 dian3
 英華	8	ying1 hua2
@@ -123589,12 +123867,14 @@
 華府	77	hua2 fu3
 華廈	3	hua2 sha4
 華德	25	hua2 de2
+華德福	0	hua2 de2 fu2
 華文	163	hua2 wen2
 華新	19	hua2 xin1
 華族	3	hua2 zu2
 華東	13	hua2 dong1
 華東地區	1	hua2 dong1 di4 qu1
 華格納	11	hua2 ge2 na4
+華梵	0	hua2 fan4
 華梵大學	6	hua2 fan4 da4 xue2
 華榮	0	hua2 rong2
 華歌爾	4	hua2 ge1 er3
@@ -125242,6 +125522,8 @@
 薪給	7	xin1 ji3
 薪資	356	xin1 zi1
 薪資表	1	xin1 zi1 biao3
+薪轉	0	xin1 zhuan3
+薪轉戶	0	xin1 zhuan3 hu4
 薪酬	8	xin1 chou2
 薪餉	2	xin1 xiang3
 薫	0	xun1
@@ -125869,6 +126151,8 @@
 虎皮	2	hu3 pi2
 虎皮羊質	0	hu3 pi2 yang2 zhi2
 虎眼石	0	hu3 yan3 shi2
+虎科	0	hu3 ke1
+虎科大	0	hu3 ke1 da4
 虎穴	6	hu3 xue4
 虎穴得子	0	hu3 xue4 de2 zi3
 虎穴龍潭	0	hu3 xue4 long2 tan2
@@ -127567,6 +127851,7 @@
 行駛	153	xing2 shi3
 行駛路線	3	xing2 shi3 lu4 xian4
 行騙	4	xing2 pian4
+行高	0	hang2 gao1
 衍	463	yan3
 衍生	265	yan3 sheng1
 衍生物	11	yan3 sheng1 wu4
@@ -127832,6 +128117,7 @@
 表叔	1	biao3 shu2
 表同情	2	biao3 tong2 qing2
 表哥	47	biao3 ge1
+表單	0	biao3 dan1
 表土	7	biao3 tu3
 表土層	0	biao3 tu3 ceng2
 表報	2	biao3 bao4
@@ -130238,6 +130524,7 @@
 訇	1	hong1
 計	19024	ji4
 計上心來	0	ji4 shang4 xin1 lai2
+計中	0	ji4 zhong1
 計件	4	ji4 jian4
 計件工資	0	ji4 jian4 gong1 zi1
 計價	71	ji4 jia4
@@ -131313,6 +131600,7 @@
 詳細	614	xiang2 xi4
 詳細的	110	xiang2 xi4 de5
 詳見	41	xiang2 jian4
+詳解	0	xiang2 jie3
 詳言之	0	xiang2 yan2 zhi1
 詳註	0	xiang2 zhu4
 詳詳細細	3	xiang2 xiang2 xi4 xi4
@@ -131860,6 +132148,7 @@
 課程	1806	ke4 cheng2
 課程標準	3	ke4 cheng2 biao1 zhun3
 課程表	2	ke4 cheng2 biao3
+課綱	0	ke4 gang1
 課表	15	ke4 biao3
 課輔班	10	ke4 fu3 ban1
 課長	92	ke4 zhang3
@@ -132047,6 +132336,7 @@
 調頻	5	tiao2 pin2
 調頻台	0	tiao2 pin2 tai2
 調頻電台	0	tiao2 pin2 dian4 tai2
+調額	0	tiao2 e2
 調養	14	tiao2 yang3
 調養生息	0	tiao2 yang3 sheng1 xi2
 調駐	1	diao4 zhu4
@@ -132645,6 +132935,7 @@
 謝謝你	46	xie4 xie5 ni3
 謝謝妳	3	xie4 xie5 ni3
 謝謝您	36	xie4 xie5 nin2
+謝辭	0	xie4 ci2
 謝金燕	5	xie4 jin1 yan4
 謝長亨	24	xie4 chang2 heng1
 謝長廷	105	xie4 chang2 ting2
@@ -133047,6 +133338,7 @@
 護幕	0	hu4 mu4
 護庇	0	hu4 bi4
 護愛	1	hu4 ai4
+護手霜	0	hu4 shou3 shuang1
 護持	7	hu4 chi2
 護教組長	1	hu4 jiao4 zu3 zhang3
 護旗	1	hu4 qi2
@@ -133281,6 +133573,7 @@
 變為	181	bian4 wei2
 變焦	15	bian4 jiao1
 變率	0	bian4 lu4
+變現	0	bian4 xian4
 變產	2	bian4 chan3
 變異	129	bian4 yi4
 變異係數	9	bian4 yi4 xi4 shu4
@@ -134761,6 +135054,7 @@
 資金平衡	0	zi1 jin1 ping2 heng2
 資金運用	4	zi1 jin1 yun4 yong4
 資金雄厚	0	zi1 jin1 xiong2 hou4
+資電	0	zi1 dian4
 賈	243	jia4
 賈人	1	gu3 ren2
 賈伯斯	9	jia3 bo2 si1
@@ -137299,6 +137593,7 @@
 車裂	1	ju1 lie4
 車裡	26	che1 li3
 車諾比耳事件	0	che1 nuo4 bi3 er3 shi4 jian4
+車貸	0	che1 dai4
 車費	22	che1 fei4
 車資	17	che1 zi1
 車距	7	che1 ju4
@@ -137763,6 +138058,7 @@
 輔系	22	fu3 xi4
 輔翼	0	fu3 yi4
 輔育院	6	fu3 yu4 yuan4
+輔英	0	fu3 ying1
 輔英醫院	1	fu3 ying1 yi1 yuan4
 輔車	1	fu3 ju1
 輔車相依	1	fu3 ju1 xiang1 yi1
@@ -139767,6 +140063,7 @@
 途遇	2	tu2 yu4
 途遙日暮	0	tu2 yao2 ri4 mu4
 逕	168	jing4
+逕博	0	jing4 bo2
 逕寄	0	jing4 ji4
 逕庭	8	jing4 ting2
 逕流	8	jing4 liu2
@@ -140089,6 +140386,7 @@
 通緝令	0	tong1 qi4 ling4
 通緝犯	32	tong1 qi4 fan4
 通縣	0	tong1 xian4
+通縮	0	tong1 suo1
 通義	4	tong1 yi4
 通考	2	tong1 kao3
 通聯	13	tong1 lian2
@@ -140693,6 +140991,7 @@
 進來	720	jin4 lai2
 進修	279	jin4 xiu1
 進修班	6	jin4 xiu1 ban1
+進修部	0	jin4 xiu1 bu4
 進價	6	jin4 jia4
 進入	2615	jin4 ru4
 進入到	43	jin4 ru4 dao4
@@ -141061,6 +141360,7 @@
 運回來	1	yun4 hui2 lai2
 運回去	3	yun4 hui2 qu4
 運安會	0	yun4 an1 hui4
+運彩	0	yun4 cai3
 運往	16	yun4 wang3
 運搬	2	yun4 ban1
 運會	193	yun4 hui4
@@ -141820,6 +142120,7 @@
 遮攔	2	zhe1 lan2
 遮斷	8	zhe1 duan4
 遮架	0	zhe1 jia4
+遮瑕	0	zhe1 xia2
 遮瞞	0	zhe1 man2
 遮罩	2	zhe1 zhao4
 遮羞	4	zhe1 xiu1
@@ -141961,6 +142262,7 @@
 選取	124	xuan3 qu3
 選單	70	xuan3 dan1
 選址	3	xuan3 zhi3
+選填	0	xuan3 tian2
 選委會	13	xuan3 wei3 hui4
 選字	63	xuan3 zi4
 選季	2	xuan3 ji4
@@ -143234,6 +143536,7 @@
 配對	92	pei4 dui4
 配對法	0	pei4 dui4 fa3
 配得	6	pei4 de2
+配息	0	pei4 xi2
 配成	14	pei4 cheng2
 配戲	0	pei4 xi4
 配戴	39	pei4 dai4
@@ -143257,6 +143560,7 @@
 配給量	0	pei4 ji3 liang4
 配置	202	pei4 zhi4
 配置圖	0	pei4 zhi4 tu2
+配股	0	pei4 gu3
 配色	32	pei4 se4
 配色盤	0	pei4 se4 pan2
 配菜	16	pei4 cai4
@@ -143741,6 +144045,7 @@
 醫學系	55	yi1 xue2 xi4
 醫學院	278	yi1 xue2 yuan4
 醫官	8	yi1 guan1
+醫專	0	yi1 zhuan1
 醫師	1305	yi1 shi1
 醫師公會	6	yi1 shi1 gong1 hui4
 醫師數	1	yi1 shi1 shu4
@@ -143763,6 +144068,7 @@
 醫療院所	91	yi1 liao2 yuan4 suo3
 醫療險	6	yi1 liao2 xian3
 醫科	34	yi1 ke1
+醫美	0	yi1 mei3
 醫者	9	yi1 zhe3
 醫葯	0	yi1 yao4
 醫藥	203	yi1 yao4
@@ -144336,6 +144642,7 @@
 金三角	15	jin1 san1 jiao3
 金不換	1	jin1 bu2 huan4
 金丹	0	jin1 dan1
+金主	0	jin1 zhu3
 金交椅	3	jin1 jiao1 yi3
 金人	16	jin1 ren2
 金像獎	37	jin1 xiang4 jiang3
@@ -144371,6 +144678,7 @@
 金城鎮	1	jin1 cheng2 zhen4
 金塊	35	jin1 kuai4
 金塊隊	7	jin1 kuai4 dui4
+金大	0	jin1 da4
 金大中	18	jin1 da4 zhong1
 金大班	0	jin1 da4 ban1
 金太宗	0	jin1 tai4 zong1
@@ -144438,6 +144746,7 @@
 金手套獎	1	jin1 shou3 tao4 jiang3
 金手指	1	jin1 shou3 zhi3
 金控	56	jin1 kong4
+金援	0	jin1 yuan2
 金文	10	jin1 wen2
 金斗	1	jin1 dou3
 金日成	15	jin1 ri4 cheng2
@@ -149010,6 +149319,7 @@
 除此	103	chu2 ci3
 除此之外	91	chu2 ci3 zhi1 wai4
 除此以外	6	chu2 ci3 yi3 wai4
+除毛	0	chu2 mao2
 除毛膏	1	chu2 mao2 gao1
 除法	5	chu2 fa3
 除清	2	chu2 qing1
@@ -149481,6 +149791,7 @@
 陼	0	zhu3
 陽	3513	yang2
 陽世	2	yang2 shi4
+陽交大	0	yang2 jiao1 da4
 陽介仁	11	yang2 jie4 ren2
 陽仲壽	1	yang2 zhong4 shou4
 陽傘	24	yang2 san3
@@ -149506,6 +149817,7 @@
 陽性	41	yang2 xing4
 陽性反應	4	yang2 xing4 fan3 ying1
 陽明	373	yang2 ming2
+陽明交通	0	yang2 ming2 jiao1 tong1
 陽明國中	1	yang2 ming2 guo2 zhong1
 陽明國小	1	yang2 ming2 guo2 xiao3
 陽明大學	18	yang2 ming2 da4 xue2
@@ -149889,6 +150201,7 @@
 隱疾	8	yin3 ji2
 隱痛	5	yin3 tong4
 隱癖	0	yin3 pi4
+隱眼	0	yin3 yan3
 隱睪症	1	yin3 gao1 zheng4
 隱瞞	67	yin3 man2
 隱私	233	yin3 si1
@@ -150042,6 +150355,7 @@
 雅婷	11	ya3 ting2
 雅安	1	ya3 an1
 雅座	2	ya3 zuo4
+雅思	0	ya3 si1
 雅惠	24	ya3 hui4
 雅意	5	ya3 yi4
 雅愛	2	ya3 ai4
@@ -150396,6 +150710,7 @@
 雙螺旋	15	shuang1 luo2 xuan2
 雙衛	5	shuang1 wei4
 雙親	45	shuang1 qin1
+雙語	0	shuang1 yu3
 雙語教育	1	shuang1 yu3 jiao4 yu4
 雙豐	0	shuang1 feng1
 雙贏	58	shuang1 ying2
@@ -150999,6 +151314,8 @@
 雲淡風輕	5	yun2 dan4 feng1 qing1
 雲漢	7	yun2 han4
 雲煙	18	yun2 yan1
+雲科	0	yun2 ke1
+雲科大	0	yun2 ke1 da4
 雲端	111	yun2 duan1
 雲端硬碟	1	yun2 duan1 ying4 die2
 雲翳	6	yun2 yi4
@@ -152778,6 +153095,7 @@
 韓江流域	0	han2 jiang1 liu2 yu4
 韓湘子	4	han2 xiang1 zi3
 韓片	4	han2 pian4
+韓系	0	han2 xi4
 韓航	2	han2 hang2
 韓製	3	han2 zhi4
 韓詩外傳	1	han2 shi1 wai4 zhuan4
@@ -152974,6 +153292,7 @@
 頂多會	0	ding3 duo1 hui4
 頂多有	0	ding3 duo1 you3
 頂多能	0	ding3 duo1 neng2
+頂大	0	ding3 da4
 頂天	9	ding3 tian1
 頂天立地	6	ding3 tian1 li4 di4
 頂好	28	ding3 hao3
@@ -152995,6 +153314,7 @@
 頂板	1	ding3 ban3
 頂棚	1	ding3 peng2
 頂樓	34	ding3 lou2
+頂標	0	ding3 biao1
 頂溪	4	ding3 xi1
 頂溪國小	3	ding3 xi1 guo2 xiao3
 頂溪站	0	ding3 xi1 zhan4
@@ -153221,6 +153541,7 @@
 預繳	5	yu4 jiao3
 預習	12	yu4 xi2
 預習功課	0	yu4 xi2 gong1 ke4
+預聘	0	yu4 pin4
 預製	1	yu4 zhi4
 預見	77	yu4 jian4
 預視	3	yu4 shi4
@@ -154880,6 +155201,7 @@
 餐會	71	can1 hui4
 餐桌	71	can1 zhuo1
 餐桌上	13	can1 zhuo1 shang4
+餐盒	0	can1 he2
 餐盒業	2	can1 he2 ye4
 餐盤	13	can1 pan2
 餐聚	4	can1 ju4
@@ -155291,6 +155613,7 @@
 香檳酒	9	xiang1 bin1 jiu3
 香櫞	0	xiang1 yuan2
 香殿	0	xiang1 dian4
+香氛	0	xiang1 fen1
 香氣	80	xiang1 qi4
 香氣四溢	2	xiang1 qi4 si4 yi4
 香水	113	xiang1 shui3
@@ -155445,6 +155768,8 @@
 馬來語	6	ma3 lai2 yu3
 馬偕	41	ma3 jie1
 馬偕紀念醫院	2	ma3 jie1 ji4 nian4 yi1 yuan4
+馬偕護專	0	ma3 jie1 hu4 zhuan1
+馬偕醫專	0	ma3 jie1 yi1 zhuan1
 馬偕醫院	12	ma3 jie1 yi1 yuan4
 馬兆駿	10	ma3 zhao4 jun4
 馬克	238	ma3 ke4
@@ -156595,6 +156920,7 @@
 體重	343	ti3 zhong4
 體重表	0	ti3 zhong4 biao3
 體重計	5	ti3 zhong4 ji4
+體院	0	ti3 yuan4
 體面	35	ti3 mian4
 體面起來	0	ti3 mian4 qi3 lai2
 體驗	697	ti3 yan4
@@ -156623,6 +156949,7 @@
 高不成低不就	2	gao1 bu4 cheng2 di1 bu2 jiu4
 高中	1400	gao1 zhong4
 高中生	128	gao1 zhong1 sheng1
+高中職	0	gao1 zhong1 zhi2
 高中部	10	gao1 zhong1 bu4
 高了	110	gao1 le5
 高二	40	gao1 er4
@@ -156923,6 +157250,8 @@
 高祖父	1	gao1 zu3 fu4
 高票	43	gao1 piao4
 高票當選	4	gao1 piao4 dang1 xuan3
+高科	0	gao1 ke1
+高科大	0	gao1 ke1 da4
 高科技	321	gao1 ke1 ji4
 高科技業	10	gao1 ke1 ji4 ye4
 高科技股	5	gao1 ke1 ji4 gu3
@@ -156931,6 +157260,7 @@
 高穹	0	gao1 qiong2
 高空	85	gao1 kong1
 高空中	1	gao1 kong1 zhong1
+高空大	0	gao1 kong1 da4
 高空彈跳	10	gao1 kong1 tan2 tiao4
 高立	3	gao1 li4
 高竿	4	gao1 gan1
@@ -157048,6 +157378,7 @@
 高遷	0	gao1 qian1
 高邁	0	gao1 mai4
 高醫	23	gao1 yi1
+高醫大	0	gao1 yi1 da4
 高金素梅	0	gao1 jin1 su4 mei2
 高錳酸鉀	0	gao1 meng3 suan1 jia3
 高鐵	275	gao1 tie3
@@ -157106,6 +157437,8 @@
 高飛狗	1	gao1 fei1 gou3
 高飛球	6	gao1 fei1 qiu2
 高飛遠走	0	gao1 fei1 yuan3 zou3
+高餐	0	gao1 can1
+高餐大	0	gao1 can1 da4
 高高	196	gao1 gao1
 高高低低	11	gao1 gao1 di1 di1
 高高在上	35	gao1 gao1 zai4 shang4
@@ -157173,6 +157506,7 @@
 髮線	1	fa3 xian4
 髮膚	2	fa3 fu1
 髮膠	0	fa3 jiao1
+髮色	0	fa3 se4
 髮菜	9	fa3 cai4
 髮蠟	3	fa3 la4
 髮蠟條	0	fa3 la4 tiao2
@@ -159568,6 +159902,7 @@
 黏膜	44	nian2 mo2
 黏膜細胞	2	nian2 mo4 xi4 bao1
 黏膠	7	nian2 jiao1
+黏膩	0	nian2 ni4
 黏著	19	nian2 zhuo2
 黏著劑	3	nian2 zhuo2 ji4
 黏著力	0	nian2 zhuo2 li4
