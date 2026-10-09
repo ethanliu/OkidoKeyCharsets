@@ -3,8 +3,7 @@
 __pycache__
 *.pyc
 bin/test.py
-dist/*
-build/*
+output/*
 rawdata/*
 tmp
 tmp.*
