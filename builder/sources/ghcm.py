@@ -4,6 +4,7 @@
 # https://github.com/zeylei/ghcm
 #
 
+import os
 from ..config import RAWDATA_DIR, TABLE_DIR, QUEUE_DIR
 from ..lib.util import run_git_pull
 from ..processors.rime2cin import yaml2cin
@@ -15,17 +16,23 @@ def pull():
 
     if response != "Already up to date.":
         print("🧹 Clearing ghcm generated files...")
-        for f in (QUEUE_DIR / "table").glob("ghcm*.cin.db"):
-            f.unlink()
+        (TABLE_DIR / "ghcm.cin").unlink()
+        (QUEUE_DIR / "table" / "ghcm.cin.db").unlink()
+        # for f in (QUEUE_DIR / "table").glob("ghcm*.cin.db"):
+        #     f.unlink()
 
 def update():
     print("⚙️ Updating ghcm CIN tables...")
 
-    source_name = RAWDATA_DIR / "ghcm" / "SM.dict.yaml"
-    dest_name = TABLE_DIR / "ghcm.cin"
-    header_name = RAWDATA_DIR / "misc" / "ghcm-header.cin"
+    source_path = RAWDATA_DIR / "ghcm" / "SM.dict.yaml"
+    dest_path = TABLE_DIR / "ghcm.cin"
+    header_path = RAWDATA_DIR / "misc" / "ghcm-header.cin"
 
-    yaml2cin(source_name, dest_name, header_name)
+    if os.path.exists(dest_path):
+        print("File exists and alreadly up to date")
+        return
+
+    yaml2cin(source_path, dest_path, header_path)
 
 	# @$(BIN_DIR)/rime2cin.py -i $(RAWDATA_DIR)/ghcm/SM.dict.yaml -o $(TABLE_DIR)/ghcm.cin -x $(MISC_DIR)/ghcm-header.cin
 

@@ -5,6 +5,7 @@
 #
 
 import re
+import os
 from tqdm import tqdm
 from ..config import RAWDATA_DIR, LEXICON_DIR
 from ..spiders.cedict_spider import run_spider
