@@ -5,17 +5,17 @@
 #
 # convert rime yaml to cin table
 
-import sys, os, argparse
+import sys, os, argparse, re
 # import importlib
 import csv
 from datetime import datetime
-from tqdm import tqdm
+# from tqdm import tqdm
 from ..lib.util import trim, chunks, track_progress
 
 # uu = importlib.import_module("lib.util")
 
-def yaml2cin(input_path, output_path, header_path):
-    filename = os.path.basename(output_path)
+def yaml2cin(input_path: str, output_path: str, header_path: str = "", strip_tone: bool | None = None) -> str:
+    # filename = os.path.basename(output_path)
     contents = ""
     began = False
     version = ''
@@ -40,6 +40,9 @@ def yaml2cin(input_path, output_path, header_path):
                 phrase = trim(row[0] or '')
                 pinyin = trim(row[1] or '')
 
+                if strip_tone == True:
+                    pinyin = re.sub('[0-9\\s]?', '', pinyin)
+
                 if pinyin == phrase:
                     pinyin = ''
 
@@ -47,21 +50,24 @@ def yaml2cin(input_path, output_path, header_path):
 
         # fp.close()
 
-    with open(header_path, 'r') as fp:
-        template = fp.read()
-        today = datetime.now()
-        template = f"# build: {today.strftime(f'%Y/%m/%d %H:%M:%S')}\n" + template
-        template = template.replace('{{version}}', version)
-        template = template.replace('{{chardef}}', contents)
-        contents = template
-        template = ''
-        fp.close()
+    if header_path:
+        with open(header_path, 'r') as fp:
+            template = fp.read()
+            today = datetime.now()
+            template = f"# build: {today.strftime(f'%Y/%m/%d %H:%M:%S')}\n" + template
+            template = template.replace('{{version}}', version)
+            template = template.replace('{{chardef}}', contents)
+            contents = template
+            template = ''
+            fp.close()
 
     # contents = header + "\n%chardef begin\n" + contents + "%chardef end\n"
 
     with open(output_path, 'w') as fp:
         fp.write(contents)
         fp.close()
+
+    return version
 
 def main():
     arg_reader = argparse.ArgumentParser(description='Convert CIN table from Rime YAML')

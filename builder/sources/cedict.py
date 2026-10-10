@@ -40,7 +40,7 @@ def process_cedict(input_file, output_dir):
     hans_contents = "";
 
     with open(input_file) as fp:
-        for chunk in chunks(fp, max = 0):
+        for chunk in chunks(fp):
             for row in tqdm(chunk, desc = "CEDICT", unit = 'MB', unit_scale = True, ascii = True):
                 row = trim(row, "#")
                 if row == "":

@@ -24,9 +24,9 @@ def pull():
 def update():
     print("⚙️ Updating ghcm CIN tables...")
 
-    source_path = RAWDATA_DIR / "ghcm" / "SM.dict.yaml"
-    dest_path = TABLE_DIR / "ghcm.cin"
-    header_path = RAWDATA_DIR / "misc" / "ghcm-header.cin"
+    source_path = str(RAWDATA_DIR / "ghcm" / "SM.dict.yaml")
+    dest_path = str(TABLE_DIR / "ghcm.cin")
+    header_path = str(RAWDATA_DIR / "misc" / "ghcm-header.cin")
 
     if os.path.exists(dest_path):
         print("File exists and alreadly up to date")
