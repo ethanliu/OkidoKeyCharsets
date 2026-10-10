@@ -1,56 +1,57 @@
-#!/usr/bin/env uv run
-#
-# cli
-#
-
-import argparse
+import importlib
 import sys
-from .sources import array10, array30, cedict, moe
+from pathlib import Path
 
-# Registry mapping source names to their respective module handlers[cite: 3, 6]
-SOURCES = {
-    "array10": array10,
-    "array30": array30,
-    "cedict": cedict,
-    "moe": moe,
-}
+# Locate the sources directory relative to cli.py
+SOURCES_DIR = Path(__file__).resolve().parent / "sources"
 
-def dispatch(command: str, target: str):
-    """Executes the requested action (pull, update, clear) on targets."""
-    targets = list(SOURCES.keys()) if target == "all" else [target]
 
-    for name in targets:
-        module = SOURCES.get(name)
-        if not module:
-            print(f"❌ Unknown source: {name}")
-            continue
+def get_available_domains() -> list[str]:
+    """Scans sources directory and returns available domain names (e.g., ['array30', 'moe'])."""
+    if not SOURCES_DIR.exists():
+        return []
+    return [
+        f.stem for f in SOURCES_DIR.glob("*.py")
+        if f.name != "__init__.py" and not f.name.startswith("_")
+    ]
 
-        action = getattr(module, command, None)
-        if callable(action):
-            action()
-        else:
-            print(f"⚠️ Source '{name}' does not implement action '{command}'")
+
+def dispatch_command(domain: str, action: str):
+    """Dynamically imports the domain module and runs the requested action function."""
+    available = get_available_domains()
+
+    if domain not in available:
+        print(f"❌ Unknown domain '{domain}'. Available: {', '.join(available)}")
+        sys.exit(1)
+
+    try:
+        # Dynamic import: equivalent to `from .sources import array30`
+        module = importlib.import_module(f".sources.{domain}", package=__package__)
+    except Exception as e:
+        print(f"❌ Failed to load domain module '{domain}': {e}")
+        sys.exit(1)
+
+    # Check if the requested action (e.g., 'update', 'pull', 'clear') exists in that module
+    action_func = getattr(module, action, None)
+    if not callable(action_func):
+        print(f"❌ Domain '{domain}' does not support action '{action}'")
+        sys.exit(1)
+
+    # Execute the action
+    print(f"⚙️ Running {domain}:{action}...")
+    action_func()
 
 
 def main():
-    parser = argparse.ArgumentParser(description="OkidoKey Asset Build Pipeline")
-    subparsers = parser.add_subparsers(dest="command", required=True)
+    # Example arguments: python cli.py array30 update
+    if len(sys.argv) < 3:
+        print(f"Usage: python -m builder <domain> <action>")
+        print(f"Available domains: {get_available_domains()}")
+        sys.exit(1)
 
-    choices = list(SOURCES.keys()) + ["all"]
-
-    # Action subcommands
-    pull_parser = subparsers.add_parser("pull", help="Pull upstream data")
-    pull_parser.add_argument("target", nargs="?", default="all", choices=choices)
-
-    update_parser = subparsers.add_parser("update", help="Update/patch local resources")
-    update_parser.add_argument("target", nargs="?", default="all", choices=choices)
-
-    clear_parser = subparsers.add_parser("clear", help="Clean up generated output")
-    clear_parser.add_argument("target", nargs="?", default="all", choices=choices)
-
-    args = parser.parse_args()
-    dispatch(args.command, args.target)
-
+    target_domain = sys.argv[1]
+    target_action = sys.argv[2]
+    dispatch_command(target_domain, target_action)
 
 if __name__ == "__main__":
     main()

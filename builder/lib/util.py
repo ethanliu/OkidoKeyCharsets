@@ -5,7 +5,7 @@
 
 import subprocess
 import re
-from itertools import islice
+# from itertools import islice
 from pathlib import Path
 from tqdm import tqdm
 from ..config import RAWDATA_DIR
@@ -83,21 +83,22 @@ def trim(str, needle = None, space = False):
 def list_unique(rows):
     return list(dict.fromkeys(filter(None, rows)))
 
-def chunks(reader, size = 100000, max = 0):
+def chunks(reader, size = 10240*32):
     chunk = []
     data = enumerate(reader)
-    if max > 0:
-        data = islice(data, max)
+    # if max > 0:
+    #     data = islice(data, max)
     for i, line in data:
         if (i % size == 0 and i > 0):
             yield chunk
             # del chunk[:]
             chunk = []
         chunk.append(line)
-    yield chunk
+    if chunk:
+        yield chunk
 
 
-def track_progress(source, desc: str = "", total = 0):
+def track_progress(source, desc: str = "", total = None):
     # format = "{desc}: {percentage:3.0f}%|{bar}|"
     # format = "{percentage:3.0f}% | {bar:20} | {n_fmt}/{total_fmt}"
     format = "⏳ {percentage:3.0f}% |{bar:25}| {desc}"

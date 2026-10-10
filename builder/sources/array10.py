@@ -10,9 +10,6 @@ from pathlib import Path
 from ..config import RAWDATA_DIR, TABLE_DIR, QUEUE_DIR
 from ..lib.util import run_git_pull
 
-TEXT_SHORT_SPECIAL = "此表格包含簡碼 (%shortcode) 及特別碼 (%special)"
-TEXT_PHRASE = "及行列輸入法官方收錄 6 萬詞的詞庫檔"
-
 def pull():
     print("🤝 Upstream pull for Array10...")
     response = run_git_pull("array10")
