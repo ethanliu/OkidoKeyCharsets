@@ -1,7 +1,7 @@
 #!/usr/bin/env uv run
 #
 # array30
-# https://github.com/
+# https://github.com/gontera/array30
 #
 
 import glob
@@ -9,44 +9,28 @@ import re
 import shutil
 from pathlib import Path
 from tqdm import tqdm
-from ..config import RAWDATA_DIR, TABLE_DIR, TMP_DIR
+from ..config import RAWDATA_DIR, TABLE_DIR, QUEUE_DIR
 from ..lib.util import run_git_pull, compare_file_age, chunks, trim
-from ..lib.cintable import CinTable, Block
+from ..lib.cintable import CinTable
 
 TEXT_SHORT_SPECIAL = "此表格包含簡碼 (%shortcode) 及特別碼 (%special)"
 TEXT_PHRASE = "及行列輸入法官方收錄 6 萬詞的詞庫檔"
 
 def pull():
-    """Pulls upstream repositories (handled via git submodule or git pull helper)."""
     print("🤝 Upstream pull for Array30...")
     response = run_git_pull("array30")
     print(response)
 
     if response != "Already up to date.":
-        print("do clean up...")
-        # TODO: remove db files or use flag for update and db
-
-    #     print("🧹 Clearing Array30 generated files...")
-    # for f in TABLE_DIR.glob("array30-OkidoKey*.cin"):
-    #     f.unlink()[cite: 2]
-
-    # phrase_csv = TMP_DIR / "array30-phrase.csv"
-    # if phrase_csv.exists():
-    #     phrase_csv.unlink()[cite: 2]
-
-
-    # check files
-    # files_map: dict[str, str] = {
-    #     "array30-OkidoKey-regular.cin": "array30-OkidoKey.cin",
-    #     "array30-OkidoKey-big.cin": "array30-OkidoKey-big.cin",
-    # }
-
-    # for [repo_path, local_path] in files_map.items():
-    #     result = compare_file_age(RAWDATA_DIR / "array30" / "OkidoKey" / repo_path, TABLE_DIR / local_path)
-    #     print(result)
+        print("🧹 Clearing Array30 generated files...")
+        # (QUEUE_DIR / "table" / "array30-OkidoKey.cin.db").unlink()
+        # (QUEUE_DIR / "table" / "array30-OkidoKey-big.cin.db").unlink()
+        # (QUEUE_DIR / "table" / "array30-OkidoKey-phrase.cin.db").unlink()
+        # (QUEUE_DIR / "table" / "array30-OkidoKey-big-phrase.cin.db").unlink()
+        for f in (QUEUE_DIR / "table").glob("array30-OkidoKey*.cin.db"):
+            f.unlink()
 
 def update():
-    """Patches raw Array30 tables and phrases into TABLE_DIR (replaces Makefile build/update)."""
     print("⚙️ Updating Array30 CIN tables and phrases...")
 
     # update_required = False
@@ -63,7 +47,7 @@ def update():
             print(f"Update: {cin_file.name}")
 
     patch_regular()
-    # patch_phrase()
+    patch_phrase()
 
     print("✅ Array30 updated successfully.")
 

@@ -3,7 +3,6 @@
 # helper
 #
 
-import sys
 import subprocess
 import re
 from itertools import islice

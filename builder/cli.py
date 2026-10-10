@@ -5,10 +5,11 @@
 
 import argparse
 import sys
-from .sources import array30, cedict, moe
+from .sources import array10, array30, cedict, moe
 
 # Registry mapping source names to their respective module handlers[cite: 3, 6]
 SOURCES = {
+    "array10": array10,
     "array30": array30,
     "cedict": cedict,
     "moe": moe,
