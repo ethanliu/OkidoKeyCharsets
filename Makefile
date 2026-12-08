@@ -26,7 +26,7 @@ run:
 	@uv run bin/$(SCRIPT)
 
 test:
-	@make -f makefiles/table.mk json
+	@uv run bin/kit2.py ./charset2 --callouts callouts.toml -o tmp/KeyboardLayouts2.json
 
 dev:
 	@make -f makefiles/dev.mk sync

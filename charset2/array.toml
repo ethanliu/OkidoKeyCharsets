@@ -1,0 +1,212 @@
+# Array
+
+# KeySpec id: lable
+
+[keycaps]
+"a" = "1-"
+"b" = "5⇣"
+"c" = "3⇣"
+"d" = "3-"
+"e" = "3⇡"
+"f" = "4-"
+"g" = "5-"
+"h" = "6-"
+"i" = "8⇡"
+"j" = "7-"
+"k" = "8-"
+"l" = "9-"
+"m" = "7⇣"
+"n" = "6⇣"
+"o" = "9⇡"
+"p" = "0⇡"
+"q" = "1⇡"
+"r" = "4⇡"
+"s" = "2-"
+"t" = "5⇡"
+"u" = "7⇡"
+"v" = "4⇣"
+"w" = "2⇡"
+"x" = "2⇣"
+"y" = "6⇡"
+"z" = "1⇣"
+"." = "9⇣"
+"/" = "0⇣"
+";" = "0-"
+"," = "8⇣"
+"?" = "？"
+"*" = "＊"
+
+[charsets.array]
+category = "compact"
+label = "行列"
+layout = [
+    ["1", "2", "3", "4", "5", "6", "7", "8", "9", "0"],
+    ["q", "w", "e", "r", "t", "y", "u", "i", "o", "p"],
+    ["a", "s", "d", "f", "g", "h", "j", "k", "l", ";"],
+    ["z", "x", "c", "v", "b", "n", "m", ",", ".", "/"],
+    ["next", "shift", "globe", "space", "del", "return"],
+]
+
+[charsets.array-pad]
+category = "regular"
+label = "行列"
+layout = [
+    ["1", "2", "3", "4", "5", "6", "7", "8", "9", "0"],
+    ["q", "w", "e", "r", "t", "y", "u", "i", "o", "p"],
+    ["a", "s", "d", "f", "g", "h", "j", "k", "l", ";"],
+    ["z", "x", "c", "v", "b", "n", "m", ",", ".", "/"],
+    ["next", "shift", "globe", "space", "del", "return", "dismiss"],
+]
+
+[charsets.array-fullsize]
+category = "desktop"
+label = "行列"
+layout = [
+    ["`", "1", "2", "3", "4", "5", "6", "7", "8", "9", "0", "-", "=", "del"],
+    ["tab", "q", "w", "e", "r", "t", "y", "u", "i", "o", "p", "[", "]", "\\"],
+    ["capslock", "a", "s", "d", "f", "g", "h", "j", "k", "l", ";", "'", "return"],
+    ["shift", "z", "x", "c", "v", "b", "n", "m", ",", ".", "/", "shift"],
+    ["next", "globe", "space", "next", "dismiss"],
+]
+
+[charsets.array-flick-choco]
+category = "choco"
+label = "行列(滑動鍵盤)"
+layout = [
+    ["esc", "1", "2", "3", "del"],
+    ["\"", "4", "5", "6", "⇡*"],
+    ["!", "7", "8", "9", "–*"],
+    ["?", ",", "0", ".", "⇣*"],
+    ["next", "globe", "space", "w", "return"],
+]
+
+[charsets.array-flick-choco.flicks]
+"1" = {"down" = "1⇣", "up" = "1⇡"}
+"2" = {"down" = "2⇣", "up" = "2⇡"}
+"3" = {"down" = "3⇣", "up" = "3⇡"}
+"4" = {"down" = "4⇣", "up" = "4⇡"}
+"5" = {"down" = "5⇣", "up" = "5⇡"}
+"6" = {"down" = "6⇣", "up" = "6⇡"}
+"7" = {"down" = "7⇣", "up" = "7⇡"}
+"8" = {"down" = "8⇣", "up" = "8⇡"}
+"9" = {"down" = "9⇣", "up" = "9⇡"}
+"0" = {"down" = "0⇣", "up" = "0⇡"}
+'"' = {"down" = "(", "up" = "["}
+"!" = {"down" = "！", "up" = "、"}
+"," = {"down" = "，"}
+"." = {"down" = "。"}
+"?" = {"down" = "？"}
+"w" = {}
+
+[charsets.array-position1-choco]
+category = "choco"
+label = "行列(方向鍵1)"
+layout = [
+    ["esc", "1", "2", "3", "del"],
+    ["\"", "4", "5", "6", "⇡*"],
+    ["!", "7", "8", "9", "–*"],
+    ["?", ",", "0", ".", "⇣*"],
+    ["next", "globe", "space", "w", "return"],
+]
+
+[charsets.array-position1-choco.callouts]
+"1" = ["_", "#", "@"]
+"2" = ["a", "b", "c"]
+"3" = ["d", "e", "f"]
+"4" = ["g", "h", "i"]
+"5" = ["j", "k", "l"]
+"6" = ["m", "n", "o"]
+"7" = ["p", "q", "r", "s"]
+"8" = ["t", "u", "v"]
+"9" = ["w", "x", "y", "z"]
+
+[charsets.array-keypad1-choco]
+category = "choco"
+label = "行列(數字1)"
+layout = [
+    ["esc", "1", "2", "3", "del"],
+    ["w", "4", "5", "6", "("],
+    ["globe", "7", "8", "9", "space"],
+    ["next", ",", "0", ".", "return"],
+]
+[charsets.array-keypad1-choco.callouts]
+"1" = ["_", "#", "@"]
+"2" = ["a", "b", "c"]
+"3" = ["d", "e", "f"]
+"4" = ["g", "h", "i"]
+"5" = ["j", "k", "l"]
+"6" = ["m", "n", "o"]
+"7" = ["p", "q", "r", "s"]
+"8" = ["t", "u", "v"]
+"9" = ["w", "x", "y", "z"]
+
+
+# {
+#     "name" = "array-keypad1-choco",
+#     "description" = "行列(數字1)",
+#     "charsets":
+#     [
+#         "[esc][1][2:abc][3:def][del]",
+#         "[w*:w][4:ghi][5:jkl][6:mno][(]",
+#         "[globe][7:pqrs][8:tuv][9:wxyz][space]",
+#         "[next][,][0][.][return]"
+#     ],
+#     "popups" = {
+#         "1" = ["_", "#", "@"],
+#         "2": ["a", "b", "c"],
+#         "3": ["d", "e", "f"],
+#         "4": ["g", "h", "i"],
+#         "5": ["j", "k", "l"],
+#         "6": ["m", "n", "o"],
+#         "7": ["p", "q", "r", "s"],
+#         "8": ["t", "u", "v"],
+#         "9": ["w", "x", "y", "z"]
+#     }
+# },
+
+[charsets.array-keypad2-choco]
+category = "choco"
+label = "行列(數字2)"
+layout = [
+    ["esc", "1", "2", "3", "del"],
+    ["(", "4", "5", "6", "\""],
+    [":", "7", "8", "9", "!"],
+    ["/", ",", "0", ".", "?"],
+    ["next", "globe", "space", "w", "return"],
+]
+[charsets.array-keypad2-choco.callouts]
+"1" = ["_", "#", "@"]
+"2" = ["a", "b", "c"]
+"3" = ["d", "e", "f"]
+"4" = ["g", "h", "i"]
+"5" = ["j", "k", "l"]
+"6" = ["m", "n", "o"]
+"7" = ["p", "q", "r", "s"]
+"8" = ["t", "u", "v"]
+"9" = ["w", "x", "y", "z"]
+
+
+#     {
+#         "name": "array-keypad2-choco",
+#         "description": "行列(數字2)",
+#         "charsets":
+#         [
+#             "[esc][1][2:abc][3:def][del]",
+#             "[(][4:ghi][5:jkl][6:mno][\"]",
+#             "[:][7:pqrs][8:tuv][9:wxyz][!]",
+#             "[/][,][0][.][?]",
+#             "[next][globe][space][w*:w][return]"
+#         ],
+#         "popups": {
+#             "1": ["_", "#", "@"],
+#             "2": ["a", "b", "c"],
+#             "3": ["d", "e", "f"],
+#             "4": ["g", "h", "i"],
+#             "5": ["j", "k", "l"],
+#             "6": ["m", "n", "o"],
+#             "7": ["p", "q", "r", "s"],
+#             "8": ["t", "u", "v"],
+#             "9": ["w", "x", "y", "z"]
+#         }
+#     }
+# ]

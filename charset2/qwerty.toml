@@ -1,0 +1,57 @@
+# QWERTY
+
+[charsets.qwerty]
+category = "compact"
+label = "QWERTY"
+layout = [
+    ["q", "w", "e", "r", "t", "y", "u", "i", "o", "p"],
+    ["spacer", "a", "s", "d", "f", "g", "h", "j", "k", "l", "spacer"],
+    ["shift", "z", "x", "c", "v", "b", "n", "m", "del"],
+    ["next", "globe", "space", "return"],
+]
+
+[charsets.qwerty-number]
+category = "compact"
+label = "QWERTY 數字鍵盤"
+default-callout = "numeric"
+layout = [
+    ["1", "2", "3", "4", "5", "6", "7", "8", "9", "0"],
+    ["q", "w", "e", "r", "t", "y", "u", "i", "o", "p"],
+    ["spacer", "a", "s", "d", "f", "g", "h", "j", "k", "l", "spacer"],
+    ["shift", "z", "x", "c", "v", "b", "n", "m", "del"],
+    ["next", "globe", "space", "return"],
+]
+
+[charsets.qwerty-pad]
+category = "regular"
+label = "QWERTY 數字鍵盤"
+layout = [
+    ["q", "w", "e", "r", "t", "y", "u", "i", "o", "p", "del"],
+    ["spacer", "a", "s", "d", "f", "g", "h", "j", "k", "l", "return"],
+    ["shift", "z", "x", "c", "v", "b", "n", "m", "shift"],
+    ["next", "globe", "space", "next", "dismiss"],
+]
+
+[charsets.qwerty-number-pad]
+category = "regular"
+label = "QWERTY 數字鍵盤"
+default-callout = "numeric"
+layout = [
+    ["1", "2", "3", "4", "5", "6", "7", "8", "9", "0", "-", "="],
+    ["q", "w", "e", "r", "t", "y", "u", "i", "o", "p", "del"],
+    ["spacer", "a", "s", "d", "f", "g", "h", "j", "k", "l", "return"],
+    ["shift", "z", "x", "c", "v", "b", "n", "m", ",", ".", "shift"],
+    ["next", "globe", "space", "next", "dismiss"],
+]
+
+[charsets.qwerty-fullsize]
+category = "desktop"
+label = "QWERTY 全尺寸鍵盤"
+default-callout = "numeric"
+layout = [
+    ["`", "1", "2", "3", "4", "5", "6", "7", "8", "9", "0", "-", "=", "del"],
+    ["tab", "q", "w", "e", "r", "t", "y", "u", "i", "o", "p", "[", "]", "\\"],
+    ["capslock", "a", "s", "d", "f", "g", "h", "j", "k", "l", ";", "'", "return"],
+    ["shift", "z", "x", "c", "v", "b", "n", "m", ",", ".", "/", "shift"],
+    ["next", "globe", "space", "next", "dismiss"],
+]
