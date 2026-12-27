@@ -5,7 +5,7 @@ category = "compact"
 label = "QWERTZ"
 layout = [
     ["q", "w", "e", "r", "t", "z", "u", "i", "o", "p"],
-    ["dummy:2", "a", "s", "d", "f", "g", "h", "j", "k", "l", "dummy:2"],
+    ["spacer", "a", "s", "d", "f", "g", "h", "j", "k", "l", "spacer"],
     ["shift", "y", "x", "c", "v", "b", "n", "m", "del"],
     ["next", "globe", "space", "return"],
 ]
@@ -16,7 +16,7 @@ label = "QWERTZ 數字鍵盤"
 layout = [
     ["1", "2", "3", "4", "5", "6", "7", "8", "9", "0", "-", "="],
     ["q", "w", "e", "r", "t", "z", "u", "i", "o", "p", "del"],
-    ["dummy:2", "a", "s", "d", "f", "g", "h", "j", "k", "l", "return"],
+    ["spacer", "a", "s", "d", "f", "g", "h", "j", "k", "l", "return"],
     ["shift", "y", "x", "c", "v", "b", "n", "m", ",", ".", "shift"],
     ["next", "globe", "space", "next", "dismiss"],
 ]
@@ -27,8 +27,9 @@ label = "QWERTZ 全尺寸鍵盤"
 default-callout = "numeric"
 layout = [
     ["`", "1", "2", "3", "4", "5", "6", "7", "8", "9", "0", "-", "=", "del"],
-    ["tab", "q", "w", "e", "r", "t", "z", "u", "i", "o", "p", ["", ""], "\\"],
+    ["tab", "q", "w", "e", "r", "t", "z", "u", "i", "o", "p", "[", "]", "\\"],
     ["capslock", "a", "s", "d", "f", "g", "h", "j", "k", "l", ";", "'", "return"],
     ["shift", "y", "x", "c", "v", "b", "n", "m", ",", ".", "/", "shift"],
     ["next", "globe", "space", "next", "dismiss"],
 ]
+

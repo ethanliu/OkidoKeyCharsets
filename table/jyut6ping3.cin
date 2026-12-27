@@ -1,5 +1,5 @@
 # Jyut6ping3 - 粵拼
-# Version: 2026.06.29
+# Version: 2026.08.10
 #
 # 本 CIN 表格轉換自 Rime 粵語拼音方案 jyut6ping3.chars.dict.yaml
 # 不含詞彙內容，將拼音去除空格後合併，並保留詞頻做為取字順序。
@@ -6325,6 +6325,8 @@ e6	誒
 ei3	欸
 ei6	欸
 ei6	誒
+et3	䊦
+et3	𬖋
 faa1	㳸
 faa1	化
 faa1	嘩
@@ -13153,6 +13155,8 @@ hyut3	狘
 hyut3	瞲
 hyut3	血
 hyut3	趐
+it3	䊦
+it3	𬖋
 jaa1	吔
 jaa2	吔
 jaa5	也
@@ -15222,6 +15226,7 @@ jit3	暍
 jit3	謁
 jit3	黦
 jit3	齧
+jit3	𬖋
 jit6	㜸
 jit6	㮆
 jit6	㴪

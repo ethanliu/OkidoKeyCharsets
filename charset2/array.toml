@@ -39,6 +39,7 @@
 [charsets.array]
 category = "compact"
 label = "行列"
+default-callout = "numeric"
 layout = [
     ["1", "2", "3", "4", "5", "6", "7", "8", "9", "0"],
     ["q", "w", "e", "r", "t", "y", "u", "i", "o", "p"],
@@ -47,9 +48,13 @@ layout = [
     ["next", "shift", "globe", "space", "del", "return"],
 ]
 
+[charsets.array.callouts]
+"l" = ["_", "#", "@"]
+
 [charsets.array-pad]
 category = "regular"
 label = "行列"
+default-callout = "numeric"
 layout = [
     ["1", "2", "3", "4", "5", "6", "7", "8", "9", "0"],
     ["q", "w", "e", "r", "t", "y", "u", "i", "o", "p"],
@@ -61,6 +66,7 @@ layout = [
 [charsets.array-fullsize]
 category = "desktop"
 label = "行列"
+default-callout = "numeric"
 layout = [
     ["`", "1", "2", "3", "4", "5", "6", "7", "8", "9", "0", "-", "=", "del"],
     ["tab", "q", "w", "e", "r", "t", "y", "u", "i", "o", "p", "[", "]", "\\"],
@@ -79,6 +85,9 @@ layout = [
     ["?", ",", "0", ".", "⇣*"],
     ["next", "globe", "space", "w", "return"],
 ]
+
+[charsets.array-flick-choco.keycaps]
+"w" = "w"
 
 [charsets.array-flick-choco.flicks]
 "1" = {"down" = "1⇣", "up" = "1⇡"}
@@ -103,11 +112,14 @@ category = "choco"
 label = "行列(方向鍵1)"
 layout = [
     ["esc", "1", "2", "3", "del"],
-    ["\"", "4", "5", "6", "⇡*"],
-    ["!", "7", "8", "9", "–*"],
-    ["?", ",", "0", ".", "⇣*"],
+    ["\"", "4", "5", "6", "⇡"],
+    ["!", "7", "8", "9", "–"],
+    ["?", ",", "0", ".", "⇣"],
     ["next", "globe", "space", "w", "return"],
 ]
+
+[charsets.array-position1-choco.keycaps]
+"w" = "w"
 
 [charsets.array-position1-choco.callouts]
 "1" = ["_", "#", "@"]
@@ -129,6 +141,10 @@ layout = [
     ["globe", "7", "8", "9", "space"],
     ["next", ",", "0", ".", "return"],
 ]
+
+[charsets.array-keypad1-choco.keycaps]
+"w" = "w"
+
 [charsets.array-keypad1-choco.callouts]
 "1" = ["_", "#", "@"]
 "2" = ["a", "b", "c"]
@@ -174,6 +190,10 @@ layout = [
     ["/", ",", "0", ".", "?"],
     ["next", "globe", "space", "w", "return"],
 ]
+
+[charsets.array-keypad2-choco.keycaps]
+"w" = "w"
+
 [charsets.array-keypad2-choco.callouts]
 "1" = ["_", "#", "@"]
 "2" = ["a", "b", "c"]
@@ -210,3 +230,4 @@ layout = [
 #         }
 #     }
 # ]
+

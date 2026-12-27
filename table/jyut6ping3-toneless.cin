@@ -1,5 +1,5 @@
 # Jyut6ping3 - 粵拼 (無調號)
-# Version: 2026.06.29
+# Version: 2026.08.10
 #
 # 本 CIN 表格轉換自 Rime 粵語拼音方案 jyut6ping3.chars.dict.yaml
 # 不含詞彙內容，將拼音去除空格後合併，並保留詞頻做為取字順序。
@@ -6319,6 +6319,8 @@ e	誒
 ei	欸
 ei	欸
 ei	誒
+et	䊦
+et	𬖋
 faa	㳸
 faa	化
 faa	嘩
@@ -13147,6 +13149,8 @@ hyut	狘
 hyut	瞲
 hyut	血
 hyut	趐
+it	䊦
+it	𬖋
 jaa	吔
 jaa	吔
 jaa	也
@@ -15216,6 +15220,7 @@ jit	暍
 jit	謁
 jit	黦
 jit	齧
+jit	𬖋
 jit	㜸
 jit	㮆
 jit	㴪

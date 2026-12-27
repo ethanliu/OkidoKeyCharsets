@@ -5,13 +5,6 @@
 # description...
 #
 
-#!/usr/bin/env uv run
-#
-# autor: Ethan Liu
-#
-# description...
-#
-
 # import os
 from pathlib import Path
 from urllib.parse import urlparse

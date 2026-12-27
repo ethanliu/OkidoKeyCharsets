@@ -1,0 +1,76 @@
+# ET26
+
+[keycaps]
+"," = "ㄝ"
+"-" = "ㄦ"
+"." = "ㄡ"
+"/" = "ㄥ"
+"0" = "ㄢ"
+"1" = "ㄅ"
+"2" = "ㄉ"
+"3" = "ˇ"
+"4" = "ˋ"
+"5" = "ㄓ"
+"6" = "ˊ"
+"7" = "˙"
+"8" = "ㄚ"
+"9" = "ㄞ"
+";" = "ㄤ"
+"a" = "ㄇ"
+"b" = "ㄖ"
+"c" = "ㄏ"
+"d" = "ㄎ"
+"e" = "ㄍ"
+"f" = "ㄑ"
+"g" = "ㄕ"
+"h" = "ㄘ"
+"i" = "ㄛ"
+"j" = "ㄨ"
+"k" = "ㄜ"
+"l" = "ㄠ"
+"m" = "ㄩ"
+"n" = "ㄙ"
+"o" = "ㄟ"
+"p" = "ㄣ"
+"q" = "ㄆ"
+"r" = "ㄐ"
+"s" = "ㄋ"
+"t" = "ㄔ"
+"u" = "ㄧ"
+"v" = "ㄒ"
+"w" = "ㄊ"
+"x" = "ㄌ"
+"y" = "ㄗ"
+"z" = "ㄈ"
+
+[charsets.bpmf]
+category = "compact"
+label = "注音"
+layout = [
+    ["q", "w", "e", "r", "t", "y", "u", "i", "o", "p"],
+    ["spacer", "a", "s", "d", "f", "g", "h", "j", "k", "l", "spacer"],
+    ["shift", "z", "x", "c", "v", "b", "n", "m", "del"],
+    ["next", "globe", "space", "return"],
+]
+
+[charsets.bpmf-pad]
+category = "regular"
+label = "注音"
+layout = [
+    ["q", "w", "e", "r", "t", "y", "u", "i", "o", "p", "del"],
+    ["spacer", "a", "s", "d", "f", "g", "h", "j", "k", "l", "return"],
+    ["shift", "z", "x", "c", "v", "b", "n", "m", "shift"],
+    ["next", "globe", "space", "next", "dismiss"],
+]
+
+[charsets.bpmf-fullsize]
+category = "desktop"
+label = "注音"
+default-callout = "numeric"
+layout = [
+    ["`", "1", "2", "3", "4", "5", "6", "7", "8", "9", "0", "-", "=", "del"],
+    ["tab", "q", "w", "e", "r", "t", "y", "u", "i", "o", "p", "[", "]", "\\"],
+    ["capslock", "a", "s", "d", "f", "g", "h", "j", "k", "l", ";", "'", "return"],
+    ["shift", "z", "x", "c", "v", "b", "n", "m", ",", ".", "/", "shift"],
+    ["next", "globe", "space", "next", "dismiss"],
+]
