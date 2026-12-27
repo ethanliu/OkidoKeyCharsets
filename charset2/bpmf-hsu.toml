@@ -1,0 +1,60 @@
+# 許氏
+
+[keycaps]
+"a" = "ㄘㄟ"
+"b" = "ㄅ"
+"c" = "ㄒㄕ"
+"d" = "ㄉˊ"
+"e" = "ㄧㄝ"
+"f" = "ㄈˇ"
+"g" = "ㄍㄜ"
+"h" = "ㄏㄛ"
+"i" = "ㄞ"
+"j" = "ㄐㄓˋ"
+"k" = "ㄎㄤ"
+"l" = "ㄌㄥㄦ"
+"m" = "ㄇㄢ"
+"n" = "ㄋㄣ"
+"o" = "ㄡ"
+"p" = "ㄆ"
+"r" = "ㄖ"
+"s" = "ㄙ˙"
+"t" = "ㄊ"
+"u" = "ㄩ"
+"v" = "ㄑㄔ"
+"w" = "ㄠ"
+"x" = "ㄨ"
+"y" = "ㄚ"
+"z" = "ㄗ"
+
+[charsets.bpmf-hsu]
+category = "compact"
+label = "注音-許氏鍵盤"
+layout = [
+    ["q", "w", "e", "r", "t", "y", "u", "i", "o", "p"],
+    ["spacer", "a", "s", "d", "f", "g", "h", "j", "k", "l", "spacer"],
+    ["shift", "z", "x", "c", "v", "b", "n", "m", "del"],
+    ["next", "globe", "space", "return"],
+]
+
+[charsets.bpmf-hsu-pad]
+category = "regular"
+label = "注音-許氏鍵盤"
+layout = [
+    ["q", "w", "e", "r", "t", "y", "u", "i", "o", "p", "del"],
+    ["spacer", "a", "s", "d", "f", "g", "h", "j", "k", "l", "return"],
+    ["shift", "z", "x", "c", "v", "b", "n", "m", "shift"],
+    ["next", "globe", "space", "next", "dismiss"],
+]
+
+[charsets.bpmf-hsu-fullsize]
+category = "desktop"
+label = "注音-許氏鍵盤"
+default-callout = "numeric"
+layout = [
+    ["`", "1", "2", "3", "4", "5", "6", "7", "8", "9", "0", "-", "=", "del"],
+    ["tab", "q", "w", "e", "r", "t", "y", "u", "i", "o", "p", "[", "]", "\\"],
+    ["capslock", "a", "s", "d", "f", "g", "h", "j", "k", "l", ";", "'", "return"],
+    ["shift", "z", "x", "c", "v", "b", "n", "m", ",", ".", "/", "shift"],
+    ["next", "globe", "space", "next", "dismiss"],
+]
