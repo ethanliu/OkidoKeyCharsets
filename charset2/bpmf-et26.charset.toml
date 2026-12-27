@@ -1,0 +1,61 @@
+# ET26
+
+[keycap]
+"a" = "ㄚ"
+"b" = "ㄅ"
+"c" = "ㄒㄕ"
+"d" = "ㄉ˙"
+"e" = "ㄧ"
+"f" = "ㄈˊ"
+"g" = "ㄐㄓ"
+"h" = "ㄏㄦ"
+"i" = "ㄞ"
+"j" = "ㄖˇ"
+"k" = "ㄎˋ"
+"l" = "ㄌㄥ"
+"m" = "ㄇㄢ"
+"n" = "ㄋㄣ"
+"o" = "ㄛ"
+"p" = "ㄆㄡ"
+"q" = "ㄗㄟ"
+"r" = "ㄜ"
+"s" = "ㄙ"
+"t" = "ㄊㄤ"
+"u" = "ㄩ"
+"v" = "ㄍㄑ"
+"w" = "ㄘㄝ"
+"x" = "ㄨ"
+"y" = "ㄔ"
+"z" = "ㄠ"
+
+[charsets.bpmf-et26]
+category = "compact"
+label = "注音-倚天26鍵盤"
+layout = [
+    ["q", "w", "e", "r", "t", "y", "u", "i", "o", "p"],
+    ["spacer", "a", "s", "d", "f", "g", "h", "j", "k", "l", "spacer"],
+    ["shift", "z", "x", "c", "v", "b", "n", "m", "del"],
+    ["next", "globe", "space", "return"],
+]
+
+[charsets.bpmf-et26-pad]
+category = "regular"
+label = "注音-倚天26鍵盤"
+layout = [
+    ["q", "w", "e", "r", "t", "y", "u", "i", "o", "p", "del"],
+    ["spacer", "a", "s", "d", "f", "g", "h", "j", "k", "l", "return"],
+    ["shift", "z", "x", "c", "v", "b", "n", "m", "shift"],
+    ["next", "globe", "space", "next", "dismiss"],
+]
+
+[charsets.bpmf-et26-fullsize]
+category = "desktop"
+label = "注音-倚天26鍵盤"
+default-callout = "numeric"
+layout = [
+    ["`", "1", "2", "3", "4", "5", "6", "7", "8", "9", "0", "-", "=", "del"],
+    ["tab", "q", "w", "e", "r", "t", "y", "u", "i", "o", "p", "[", "]", "\\"],
+    ["capslock", "a", "s", "d", "f", "g", "h", "j", "k", "l", ";", "'", "return"],
+    ["shift", "z", "x", "c", "v", "b", "n", "m", ",", ".", "/", "shift"],
+    ["next", "globe", "space", "next", "dismiss"],
+]
