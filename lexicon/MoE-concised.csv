@@ -2259,7 +2259,7 @@
 陪審	0	pei2 shen3
 陪審團	0	pei2 shen3 tuan2
 陪葬	0	pei2 zang4
-陪罪	0	pei2 zui4
+賠罪	0	pei2 zui4
 賠本	0	pei2 ben3
 賠不是	0	pei2 bu4 shi4
 賠了夫人又折兵	0	pei2 le5 fu1 ren2 you4 zhe2 bing1
@@ -4098,6 +4098,7 @@
 冥壽	0	ming2 shou4
 冥思	0	ming2 si1
 冥頑	0	ming2 wan2
+冥頑不靈	0	ming2 wan2 bu4 ling2
 冥王星	0	ming2 wang2 xing1
 瞑目	0	ming2 mu4
 螟蛉	0	ming2 ling2
@@ -10527,6 +10528,7 @@
 腦力	0	nao3 li4
 腦力激盪	0	nao3 li4 ji1 dang4
 腦瘤	0	nao3 liu2
+腦容量	0	nao3 rong2 liang4
 腦幹	0	nao3 gan4
 腦殼	0	nao3 ke2
 腦海	0	nao3 hai3
@@ -10540,7 +10542,9 @@
 腦震盪	0	nao3 zhen4 dang4
 腦中樞	0	nao3 zhong1 shu1
 腦腫瘤	0	nao3 zhong3 liu2
+腦中風	0	nao3 zhong4 feng1
 腦出血	0	nao3 chu1 xie3
+腦神經	0	nao3 shen2 jing1
 腦神經衰弱	0	nao3 shen2 jing1 shuai1 ruo4
 腦子	0	nao3 zi5
 腦組織	0	nao3 zu3 zhi1
@@ -11351,6 +11355,7 @@
 來由	0	lai2 you2
 來往	0	lai2 wang3
 來源	0	lai2 yuan2
+萊姆酒	0	lai2 mu3 jiu3
 賴皮	0	lai4 pi2
 賴債	0	lai4 zhai4
 賴帳	0	lai4 zhang4
@@ -12617,6 +12622,7 @@
 淋巴	0	lin2 ba1
 淋巴結	0	lin2 ba1 jie2
 淋巴腺	0	lin2 ba1 xian4
+淋病	0	lin2 bing4
 淋漓	0	lin2 li2
 淋漓盡致	0	lin2 li2 jin4 zhi4
 淋溼	0	lin2 shi1
@@ -14932,6 +14938,7 @@
 公保	0	gong1 bao3
 公報	0	gong1 bao4
 公報私仇	0	gong1 bao4 si1 chou2
+公秉	0	gong1 bing3
 公布	0	gong1 bu4
 公婆	0	gong1 po2
 公平	0	gong1 ping2
@@ -14994,6 +15001,7 @@
 公害	0	gong1 hai4
 公毫	0	gong1 hao2
 公函	0	gong1 han2
+公衡	0	gong1 heng2
 公會	0	gong1 hui4
 公積金	0	gong1 ji1 jin1
 公祭	0	gong1 ji4
@@ -15003,6 +15011,8 @@
 公斤	0	gong1 jin1
 公決	0	gong1 jue2
 公器	0	gong1 qi4
+公錢	0	gong1 qian2
+公頃	0	gong1 qing3
 公權	0	gong1 quan2
 公權力	0	gong1 quan2 li4
 公休	0	gong1 xiu1
@@ -15011,6 +15021,7 @@
 公職人員	0	gong1 zhi2 ren2 yuan2
 公制	0	gong1 zhi4
 公債	0	gong1 zhai4
+公丈	0	gong1 zhang4
 公正	0	gong1 zheng4
 公證	0	gong1 zheng4
 公證結婚	0	gong1 zheng4 jie2 hun1
@@ -15033,7 +15044,9 @@
 公事包	0	gong1 shi4 bao1
 公事公辦	0	gong1 shi4 gong1 ban4
 公視	0	gong1 shi4
+公勺	0	gong1 shao2
 公審	0	gong1 shen3
+公升	0	gong1 sheng1
 公署	0	gong1 shu3
 公然	0	gong1 ran2
 公認	0	gong1 ren4
@@ -15041,6 +15054,7 @@
 公子哥兒	0	gong1 zi3 ge1
 公廁	0	gong1 ce4
 公撮	0	gong1 cuo4
+公寸	0	gong1 cun4
 公司	0	gong1 si1
 公絲	0	gong1 si1
 公訴	0	gong1 su4
@@ -18432,6 +18446,7 @@
 甲蟲	0	jia3 chong2
 甲子	0	jia3 zi3
 甲魚	0	jia3 yu2
+夏楚	0	jia3 chu3
 假扮	0	jia3 ban4
 假寐	0	jia3 mei4
 假冒	0	jia3 mao4
@@ -18552,6 +18567,7 @@
 揭示	0	jie1 shi4
 街坊	0	jie1 fang1
 街道	0	jie1 dao4
+街頭劇	0	jie1 tou2 ju4
 街頭巷尾	0	jie1 tou2 xiang4 wei3
 街談巷議	0	jie1 tan2 xiang4 yi4
 街角	0	jie1 jiao3
@@ -20890,6 +20906,7 @@
 僑務	0	qiao2 wu4
 橋牌	0	qiao2 pai2
 橋墩	0	qiao2 dun1
+橋頭堡	0	qiao2 tou2 bao3
 橋孔	0	qiao2 kong3
 橋劇	0	qiao2 ju4
 橋藝	0	qiao2 yi4
@@ -22165,6 +22182,7 @@
 夕照	0	xi4 zhao4
 夕陽	0	xi4 yang2
 夕陽工業	0	xi4 yang2 gong1 ye4
+矽谷	0	xi4 gu3
 矽晶片	0	xi4 jing1 pian4
 系統	0	xi4 tong3
 系列	0	xi4 lie4
@@ -23455,6 +23473,7 @@
 香腸	0	xiang1 chang2
 香醇	0	xiang1 chun2
 香水	0	xiang1 shui3
+香肉	0	xiang1 rou4
 香皂	0	xiang1 zao4
 香菜	0	xiang1 cai4
 香草	0	xiang1 cao3
@@ -23462,6 +23481,7 @@
 香案	0	xiang1 an4
 香油	0	xiang1 you2
 香油錢	0	xiang1 you2 qian2
+香煙	0	xiang1 yan1
 香豔	0	xiang1 yan4
 香味	0	xiang1 wei4
 鄉巴佬	0	xiang1 ba1 lao3
@@ -24352,6 +24372,7 @@
 植樹	0	zhi2 shu4
 植牙	0	zhi2 ya2
 植物	0	zhi2 wu4
+植物馴化	0	zhi2 wu4 xun2 hua4
 植物人	0	zhi2 wu4 ren2
 植物園	0	zhi2 wu4 yuan2
 殖民地	0	zhi2 min2 di4
@@ -26154,6 +26175,7 @@
 種族主義	0	zhong3 zu2 zhu3 yi4
 踵繼	0	zhong3 ji4
 踵謝	0	zhong3 xie4
+中風	0	zhong4 feng1
 中彈	0	zhong4 dan4
 中毒	0	zhong4 du2
 中聽	0	zhong4 ting1
@@ -27375,6 +27397,7 @@
 吹襲	0	chui1 xi2
 吹噓	0	chui1 xu1
 吹奏	0	chui1 zou4
+吹奏樂器	0	chui1 zou4 yue4 qi4
 炊具	0	chui1 ju4
 炊事	0	chui1 shi4
 炊煙	0	chui1 yan1
@@ -30211,6 +30234,7 @@
 繞行	0	rao4 xing2
 柔美	0	rou2 mei3
 柔媚	0	rou2 mei4
+柔道	0	rou2 dao4
 柔嫩	0	rou2 nen4
 柔能克剛	0	rou2 neng2 ke4 gang1
 柔和	0	rou2 he2
@@ -31412,6 +31436,7 @@
 祖傳	0	zu3 chuan2
 祖師	0	zu3 shi1
 祖宗	0	zu3 zong1
+組頭	0	zu3 tou2
 組合	0	zu3 he2
 組件	0	zu3 jian4
 組曲	0	zu3 qu3
@@ -31938,6 +31963,7 @@
 彩雲	0	cai3 yun2
 綵球	0	cai3 qiu2
 踩踏	0	cai3 ta4
+踩高蹺	0	cai3 gao1 qiao1
 菜圃	0	cai4 pu3
 菜刀	0	cai4 dao1
 菜單	0	cai4 dan1
@@ -32603,6 +32629,7 @@
 三魂七魄	0	san1 hun2 qi1 po4
 三皇五帝	0	san1 huang2 wu3 di4
 三級跳	0	san1 ji2 tiao4
+三級跳遠	0	san1 ji2 tiao4 yuan3
 三夾板	0	san1 jia2 ban3
 三界公	0	san1 jie4 gong1
 三角戀愛	0	san1 jiao3 lian4 ai4
@@ -32757,6 +32784,7 @@
 簌簌	0	su4 su4
 訴苦	0	su4 ku3
 訴求	0	su4 qiu2
+訴請	0	su4 qing3
 訴狀	0	su4 zhuang4
 訴說	0	su4 shuo1
 訴訟	0	su4 song4
@@ -32868,6 +32896,7 @@
 碎屍萬段	0	sui4 shi1 wan4 duan4
 歲末	0	sui4 mo4
 歲暮	0	sui4 mu4
+歲寒三友	0	sui4 han2 san1 you3
 歲出	0	sui4 chu1
 歲數	0	sui4 shu4
 歲入	0	sui4 ru4
@@ -32882,6 +32911,7 @@
 酸鹼度	0	suan1 jian3 du4
 酸性	0	suan1 xing4
 酸楚	0	suan1 chu3
+酸菜	0	suan1 cai4
 酸雨	0	suan1 yu3
 蒜頭	0	suan4 tou2
 算盤	0	suan4 pan2
@@ -33207,7 +33237,9 @@
 安培小時	0	an1 pei2 xiao3 shi2
 安貧樂道	0	an1 pin2 le4 dao4
 安眠	0	an1 mian2
+安眠藥	0	an1 mian2 yao4
 安民	0	an1 min2
+安非他命	0	an1 fei1 ta1 ming4
 安分守己	0	an1 fen4 shou3 ji3
 安撫	0	an1 fu3
 安打	0	an1 da3
@@ -34251,6 +34283,7 @@
 夜闌人靜	0	ye4 lan2 ren2 jing4
 夜郎自大	0	ye4 lang2 zi4 da4
 夜光杯	0	ye4 guang1 bei1
+夜壺	0	ye4 hu2
 夜間	0	ye4 jian1
 夜間部	0	ye4 jian1 bu4
 夜景	0	ye4 jing3
@@ -34369,6 +34402,7 @@
 瑤池	0	yao2 chi2
 遙不可及	0	yao2 bu4 ke3 ji2
 遙控	0	yao2 kong4
+遙控飛機	0	yao2 kong4 fei1 ji1
 遙祭	0	yao2 ji4
 遙測	0	yao2 ce4
 遙憶	0	yao2 yi4
@@ -34710,6 +34744,7 @@
 有效	0	you3 xiao4
 有閒	0	you3 xian2
 有限	0	you3 xian4
+有限公司	0	you3 xian4 gong1 si1
 有線電視	0	you3 xian4 dian4 shi4
 有心	0	you3 xin1
 有心人	0	you3 xin1 ren2
@@ -34747,6 +34782,7 @@
 有眼不識泰山	0	you3 yan3 bu4 shi4 tai4 shan1
 有眼無珠	0	you3 yan3 wu2 zhu1
 有氧舞蹈	0	you3 yang3 wu3 dao4
+有氧運動	0	you3 yang3 yun4 dong4
 有為	0	you3 wei2
 有望	0	you3 wang4
 有餘	0	you3 yu2
@@ -34816,6 +34852,7 @@
 煙煤	0	yan1 mei2
 煙幕	0	yan1 mu4
 煙幕彈	0	yan1 mu4 dan4
+煙斗	0	yan1 dou3
 煙毒	0	yan1 du2
 煙花	0	yan1 hua1
 煙火	0	yan1 huo3
@@ -35342,6 +35379,7 @@
 羊膜穿刺術	0	yang2 mo2 chuan1 ci4 shu4
 羊毛	0	yang2 mao2
 羊毛出在羊身上	0	yang2 mao2 chu1 zai4 yang2 shen1 shang4
+羊癲瘋	0	yang2 dian1 feng1
 羊羹	0	yang2 geng1
 羊毫	0	yang2 hao2
 羊質虎皮	0	yang2 zhi2 hu3 pi2
@@ -35494,6 +35532,7 @@
 膺選	0	ying1 xuan3
 膺任	0	ying1 ren4
 鷹派	0	ying1 pai4
+鷹勾鼻	0	ying1 gou1 bi2
 鷹架	0	ying1 jia4
 鷹式飛彈	0	ying1 shi4 fei1 dan4
 鷹揚	0	ying1 yang2
@@ -35557,6 +35596,7 @@
 營私舞弊	0	ying2 si1 wu3 bi4
 營業	0	ying2 ye4
 營業稅	0	ying2 ye4 shui4
+營業額	0	ying2 ye4 e2
 營養	0	ying2 yang3
 營運	0	ying2 yun4
 贏得	0	ying2 de2
@@ -35657,6 +35697,7 @@
 汙染	0	wu1 ran3
 汙辱	0	wu1 ru4
 汙損	0	wu1 sun3
+巫婆	0	wu1 po2
 巫蠱	0	wu1 gu3
 巫師	0	wu1 shi1
 巫術	0	wu1 shu4
@@ -35677,10 +35718,10 @@
 屋宇	0	wu1 yu3
 烏梅	0	wu1 mei2
 烏豆	0	wu1 dou4
-烏拉圭回合談判	0	wu1 la1 gui1 hui2 he2 tan2 pan4
 烏溜溜	0	wu1 liu1 liu1
 烏亮	0	wu1 liang4
 烏骨雞	0	wu1 gu3 ji1
+烏龜	0	wu1 gui1
 烏合之眾	0	wu1 he2 zhi1 zhong4
 烏黑	0	wu1 hei1
 烏腳病	0	wu1 jiao3 bing4
@@ -36082,6 +36123,7 @@
 蛙鏡	0	wa1 jing4
 蛙式	0	wa1 shi4
 蛙人操	0	wa1 ren2 cao1
+窪地	0	wa1 di4
 娃兒	0	wa2
 娃娃	0	wa2 wa5
 瓦特	0	wa3 te4
@@ -36143,6 +36185,7 @@
 外貌	0	wai4 mao4
 外面	0	wai4 mian4
 外放	0	wai4 fang4
+外道	0	wai4 dao4
 外丹功	0	wai4 dan1 gong1
 外敵	0	wai4 di2
 外地	0	wai4 di4
@@ -36369,6 +36412,7 @@
 微笑	0	wei2 xiao4
 微型	0	wei2 xing2
 微醺	0	wei2 xun1
+微生物	0	wei2 sheng1 wu4
 微弱	0	wei2 ruo4
 微詞	0	wei2 ci2
 微言大義	0	wei2 yan2 da4 yi4
@@ -37032,6 +37076,7 @@
 魚鰭	0	yu2 qi2
 魚蝦	0	yu2 xia1
 魚池	0	yu2 chi2
+魚翅	0	yu2 chi4
 魚叉	0	yu2 cha1
 魚水之歡	0	yu2 shui3 zhi1 huan1
 魚肉	0	yu2 rou4
@@ -37809,6 +37854,7 @@
 平板電腦	0	ping2 ban3 dian4 nao3
 智慧型手機	0	zhi4 hui4 xing2 shou3 ji1
 低頭族	0	di1 tou2 zu2
+草莓族	0	cao3 mei2 zu2
 雨露均霑	0	yu3 lu4 jun1 zhan1
 動見觀瞻	0	dong4 jian4 guan1 zhan1
 淡定	0	dan4 ding4
@@ -38471,3 +38517,4 @@
 鄉下人	0	xiang1 xia4 ren2
 高呼	0	gao1 hu1
 臭味相投	0	xiu4 wei4 xiang1 tou2
+西邊	0	xi1 bian1

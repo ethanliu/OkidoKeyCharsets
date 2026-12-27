@@ -1,59 +1,48 @@
-%gen_inp
-
 # 行列輸入法 30 鍵版鍵碼表 array30 for OkidoKey/Frankie (v2026-1.0), 2026-03-29
 # 官方下載網址 https://github.com/gontera/array30
 # 有關本鍵碼表使用說明，請參閱 https://github.com/gontera/array30/wiki
-#
-# 此表格包含簡碼 (%shortcode) 及特別碼 (%special)
-# 及行列輸入法官方收錄 6 萬詞的詞庫檔
-#
-
-%ename array30-phrase
-%cname 行列30(詞庫版)
-%encoding UTF-8
-%selkey 1234567890
+# 
+# 此表格包含簡碼 (%shortcode) 及特別碼 (%special) 及行列輸入法官方收錄 6 萬詞的詞庫檔
+%gen_inp	
+%ename	array30-phrase
+%cname	行列30(詞庫版)
+%encoding	UTF-8
+%selkey	1234567890
 %keyname begin
-a 1-
-b 5⇣
-c 3⇣
-d 3-
-e 3⇡
-f 4-
-g 5-
-h 6-
-i 8⇡
-j 7-
-k 8-
-l 9-
-m 7⇣
-n 6⇣
-o 9⇡
-p 0⇡
-q 1⇡
-r 4⇡
-s 2-
-t 5⇡
-u 7⇡
-v 4⇣
-w 2⇡
-x 2⇣
-y 6⇡
-z 1⇣
-. 9⇣
-/ 0⇣
-; 0-
-, 8⇣
-? ？
-* ＊
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+.
+/
+;
+,
+?
+*
 %keyname end
-#%quickkey begin
-#
-#quickkey definitions
-#
-#%quickkey end
-
 %chardef begin
-# Begin of CJK Unified Ideographs
 cpu	溫
 wpu	媼
 g.;	啟
@@ -13636,8 +13625,6 @@ iolj	鉚
 u,av	鮇
 grsz	碡
 /rsz	蝳
-
-# Begin of Special Codes
 ,;	嗚
 ,/	釋
 ,a	煤
@@ -14036,9 +14023,6 @@ zm	厲
 zr	壓
 zv	秦
 zw	矮
-# End of Special Codes
-
-# Begin of Compatible Input Codes
 kosf	侮
 ;gzt	哪
 wgzt	娜
@@ -24353,10 +24337,6 @@ owb;	鿼
 rhbt	鿾
 rhtt	鿾
 qhkc	鿿
-# End of Compatible Input Codes
-# End of CJK Unified Ideographs
-
-# Begin of CJK Unified Ideographs Extension A
 fai	㐀
 apk	㐁
 qqqi	㐂
@@ -31923,9 +31903,6 @@ ukxni	䶼
 u.d.i	䶽
 okjk	䶾
 ibsi	䶿
-# End of CJK Unified Ideographs Extension A
-
-# Begin of CJK Symbols & Punctuation
 w0	ㄅ
 w0	ㄆ
 w0	ㄇ
@@ -32916,10 +32893,6 @@ hg9	㇢
 hg9	㇣
 hg9	㇤
 hg9	㇥
-# End of CJK Symbols & Punctuation
- 
-# Begin of phrase
-
 ,	,
 ,,,	米糕
 ,,,,	炎炎
@@ -93288,9 +93261,7 @@ zzz	大丈夫
 zzza	需不需要
 zzzj	歷歷在目
 zzzx	大丈夫能屈能伸
-# End of phrase
 %chardef end
-
 %shortcode begin
 ,	，
 ,	火
@@ -102592,7 +102563,7 @@ zz	⎔
 zz	⎔
 zz	靂
 zz	替
-%shortcode end
+%chardef end
 %special begin
 ak	大
 ah	不
@@ -102992,4 +102963,4 @@ z/	感
 /w	按
 /;	喜
 dp	舊
-%special end
+%chardef end

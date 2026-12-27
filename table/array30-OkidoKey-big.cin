@@ -1,57 +1,48 @@
-%gen_inp
-# 行列輸入法 30 鍵版鍵碼表 array30 for OkidoKey/Frankie (v2026-1.02), 2026-04-07
+# 行列輸入法 30 鍵版鍵碼表 array30 for OkidoKey/Frankie (v2026-1.1), 2026/09/28
 # 官方下載網址 https://github.com/gontera/array30
 # 有關本鍵碼表使用說明，請參閱 https://github.com/gontera/array30/wiki
-
-#
+# 
 # 此表格包含簡碼 (%shortcode) 及特別碼 (%special)
-#
-%ename array30-big
-%cname 行列30-大字集
-%encoding UTF-8
-%selkey 1234567890
+%gen_inp	
+%ename	array30-big
+%cname	行列30-大字集
+%encoding	UTF-8
+%selkey	1234567890
 %keyname begin
-a 1-
-b 5⇣
-c 3⇣
-d 3-
-e 3⇡
-f 4-
-g 5-
-h 6-
-i 8⇡
-j 7-
-k 8-
-l 9-
-m 7⇣
-n 6⇣
-o 9⇡
-p 0⇡
-q 1⇡
-r 4⇡
-s 2-
-t 5⇡
-u 7⇡
-v 4⇣
-w 2⇡
-x 2⇣
-y 6⇡
-z 1⇣
-. 9⇣
-/ 0⇣
-; 0-
-, 8⇣
-? ？
-* ＊
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+.
+/
+;
+,
+?
+*
 %keyname end
-#%quickkey begin
-#
-#quickkey definitions
-#
-#%quickkey end
-
 %chardef begin
-# Begin of CJK Unified Ideographs
 cpu	溫
 wpu	媼
 g.;	啟
@@ -13634,8 +13625,6 @@ iolj	鉚
 u,av	鮇
 grsz	碡
 /rsz	蝳
-
-# Begin of Special Codes
 ,;	嗚
 ,/	釋
 ,a	煤
@@ -14034,9 +14023,6 @@ zm	厲
 zr	壓
 zv	秦
 zw	矮
-# End of Special Codes
-
-# Begin of Compatible Input Codes
 kosf	侮
 ;gzt	哪
 wgzt	娜
@@ -24351,10 +24337,6 @@ owb;	鿼
 rhbt	鿾
 rhtt	鿾
 qhkc	鿿
-# End of Compatible Input Codes
-# End of CJK Unified Ideographs
-
-# Begin of CJK Unified Ideographs Extension A
 fai	㐀
 apk	㐁
 qqqi	㐂
@@ -31921,9 +31903,6 @@ ukxni	䶼
 u.d.i	䶽
 okjk	䶾
 ibsi	䶿
-# End of CJK Unified Ideographs Extension A
-
-# Begin of CJK Unified Ideographs Extension B
 adqi	𠀀
 agi	𠀁
 asi	𠀂
@@ -81341,9 +81320,6 @@ qqqqi	𪛜
 shi	𪛝
 arfvi	𪛞
 jari	𪛟
-# End of CJK Unified Ideographs Extension B
-
-# Begin of CJK Unified Ideographs Extension C
 fgi	𪜀
 aji	𪜁
 alshi	𪜂
@@ -86064,9 +86040,6 @@ ddbbi	𫜼
 aekvi	𫜽
 jaui	𫜾
 vibni	𫜿
-# End of CJK Unified Ideographs Extension C
-
-# Begin of CJK Unified Ideographs Extension D
 tttti	𫝀
 qei	𫝁
 a;ei	𫝁
@@ -86331,9 +86304,7 @@ e,d;i	𫠚
 eipri	𫠛
 eiosi	𫠜
 cj;si	𫠝
-# End of CJK Unified Ideographs Extension D
-
-# Begin of CJK Unified Ideographs Extension E
+pjki	𫠞
 asi	𫠠
 akdi	𫠡
 eaadi	𫠢
@@ -92993,9 +92964,6 @@ epi	𬺩
 dykbi	𬺫
 w./ki	𬺬
 .ozdi	𬺭
-# End of CJK Unified Ideographs Extension E
-
-# Begin of CJK Unified Ideographs Extension F
 ffffi	𬺰
 fli	𬺱
 sai	𬺲
@@ -101590,9 +101558,6 @@ j;tji	𮯞
 j;sji	𮯞
 j;sji	𮯟
 i;;pi	𮯠
-# End of CJK Unified Ideographs Extension F
-
-# Begin of CJK Unified Ideographs Extension G
 asi	𰀀
 ffffi	𰀁
 qai	𰀂
@@ -107176,9 +107141,6 @@ jps,i	𱍆
 ,.jsi	𱍈
 i;;si	𱍉
 i;;pi	𱍊
-# End of CJK Unified Ideographs Extension G
-
-# Begin of CJK Unified Ideographs Extension H
 aaci	𱍐
 rxai	𱍑
 adjzi	𱍒
@@ -111371,9 +111333,6 @@ yps.i	𲎬
 ypsri	𲎭
 jpsfi	𲎮
 ddjfi	𲎯
-# End of CJK Unified Ideographs Extension H
-
-# Begin of CJK Unified Ideographs Extension I
 aeai	𮯰
 mmmmi	𮯱
 oqi	𮯲
@@ -111996,9 +111955,6 @@ dilai	𮹚
 cpyai	𮹛
 reqai	𮹜
 zqhhi	𮹝
-# End of CJK Unified Ideographs Extension I
-
-#Begin of CJK Unified Ideographs Extension J
 adgi	𲎰
 qsi	𲎱
 alji	𲎲
@@ -116297,9 +116253,6 @@ yuq,i	𳑶
 ypsdi	𳑷
 ypspi	𳑸
 ys,di	𳑹
-# End of CJK Unified Ideographs Extension J
-
-# Begin of CJK Symbols & Punctuation
 w0	ㄅ
 w0	ㄆ
 w0	ㄇ
@@ -117290,7 +117243,6 @@ hg9	㇢
 hg9	㇣
 hg9	㇤
 hg9	㇥
-# End of CJK Symbols & Punctuation
 %chardef end
 %shortcode begin
 ,	，
@@ -126593,7 +126545,7 @@ zz	⎔
 zz	⎔
 zz	靂
 zz	替
-%shortcode end
+%chardef end
 %special begin
 ak	大
 ah	不
@@ -126993,4 +126945,4 @@ z/	感
 /w	按
 /;	喜
 dp	舊
-%special end
+%chardef end
