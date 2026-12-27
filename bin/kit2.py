@@ -92,15 +92,19 @@ def convert_directory(input_dir: Path, callouts_file: Path, output_file: Path) -
 
         charsets = doc.get("charsets") or {}
         for name, charset in charsets.items():
+            # print(name)
             charset_category = charset.get("category", "compact")
             charset_label = charset.get("label", "")
             charset_layout = charset.get("layout", [])
-            charset_callouts = charset.get("callouts", {}) or {}
+            charset_keycaps = charset.get("keycaps", {}) or {}
+            charset_callouts: dict[str, list[str]] = charset.get("callouts", {}) or {}
             charset_flicks = charset.get("flicks", {}) or {}
 
             # print(charset_flicks)
             user_default_callout_set = charset.get("default-callout") or "qwerty"
-            use_default_callouts = default_callouts.get(user_default_callout_set) or {}
+            use_default_callouts: dict[str, str] = default_callouts.get(user_default_callout_set) or {}
+            # print(name, user_default_callout_set)
+            # print(use_default_callouts)
 
             key_counts: dict[str, int] = {}
             rows_out = []
@@ -108,6 +112,7 @@ def convert_directory(input_dir: Path, callouts_file: Path, output_file: Path) -
             for raw_row in charset_layout:
                 row_specs = []
                 for token in raw_row:
+                    # print(token)
                     key_type = infer_key_type(token)
                     key_id = make_key_id(token, key_type, key_counts)
                     options = charset_callouts.get(token) or use_default_callouts.get(token) or []
@@ -116,7 +121,7 @@ def convert_directory(input_dir: Path, callouts_file: Path, output_file: Path) -
                     flick_down = flicks.get("down")
                     keyspect = {
                         "id": key_id,
-                        "label": file_keycaps.get(token) or token,
+                        "label": charset_keycaps.get(token) or file_keycaps.get(token) or token,
                         "type": key_type,
                         "options": options,
                         "flickDown": flick_down,

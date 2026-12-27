@@ -1,0 +1,35 @@
+# Colemak
+
+[charsets.colemak]
+category = "compact"
+label = "Colemak"
+layout = [
+    ["q", "w", "f", "p", "g", "j", "l", "u", "y", "del"],
+    ["spacer", "a", "r", "s", "t", "d", "h", "n", "e", "i", "o", "return"],
+    ["shift", "z", "x", "c", "v", "b", "k", "m", "del"],
+    ["next", "globe", "space", "return"],
+]
+
+[charsets.colemak-pad]
+category = "regular"
+label = "Colemak"
+default-callout = "numeric"
+layout = [
+    ["`", "1", "2", "3", "4", "5", "6", "7", "8", "9", "0", "-", "=", "del"],
+    ["q", "w", "f", "p", "g", "j", "l", "u", "y", "del"],
+    ["spacer", "a", "r", "s", "t", "d", "h", "n", "e", "i", "o", "return"],
+    ["shift", "z", "x", "c", "v", "b", "k", "m", "shift"],
+    ["next", "globe", "space", "next", "dismiss"],
+]
+
+[charsets.colemak-fullsize]
+category = "desktop"
+label = "Colemak 全尺寸鍵盤"
+default-callout = "numeric"
+layout = [
+    ["`", "1", "2", "3", "4", "5", "6", "7", "8", "9", "0", "-", "=", "del"],
+    ["tab", "q", "w", "f", "p", "g", "j", "l", "u", "y", "[", "]", "\\"],
+    ["capslock", "a", "r", "s", "t", "d", "h", "n", "e", "i", "o", ";", "'", "return"],
+    ["shift", "z", "x", "c", "v", "b", "k", "m", ",", ".", "/", "shift"],
+    ["next", "globe", "space", "next", "dismiss"],
+]

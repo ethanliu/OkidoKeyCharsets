@@ -27,6 +27,7 @@ run:
 
 test:
 	@uv run bin/kit2.py ./charset2 --callouts callouts.toml -o tmp/KeyboardLayouts2.json
+	@cp tmp/KeyboardLayouts2.json ../baker.next/baker.next/Resources
 
 dev:
 	@make -f makefiles/dev.mk sync

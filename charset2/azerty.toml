@@ -1,0 +1,34 @@
+# AZERTY
+
+[charsets.azerty]
+category = "compact"
+label = "AZERTY"
+layout = [
+    ["a", "z", "e", "r", "t", "y", "u", "i", "o", "p"],
+    ["spacer", "q", "s", "d", "f", "g", "h", "j", "k", "l", "m", "spacer"],
+    ["shift", "w", "x", "c", "v", "b", "n", "del"],
+    ["next", "globe", "space", "return"],
+]
+
+[charsets.azerty-pad]
+category = "regular"
+label = "AZERTY 數字鍵盤"
+layout = [
+    ["1", "2", "3", "4", "5", "6", "7", "8", "9", "0", "-", "="],
+    ["a", "z", "e", "r", "t", "y", "u", "i", "o", "p", "del"],
+    ["spacer", "q", "s", "d", "f", "g", "h", "j", "k", "l", "m", "return"],
+    ["shift", "w", "x", "c", "v", "b", "n", ",", ".", "shift"],
+    ["next", "globe", "space", "next", "dismiss"],
+]
+
+[charsets.azerty-fullsize]
+category = "desktop"
+label = "AZERTY 全尺寸鍵盤"
+default-callout = "numeric"
+layout = [
+    ["`", "1", "2", "3", "4", "5", "6", "7", "8", "9", "0", "-", "=", "del"],
+    ["tab", "a", "z", "e", "r", "t", "y", "u", "i", "o", "p", "[", "]", "\\"],
+    ["capslock", "q", "s", "d", "f", "g", "h", "j", "k", "l", "m", ";", "'", "return"],
+    ["shift", ">", "w", "x", "c", "v", "b", "n", ",", ".", "/", "shift"],
+    ["next", "globe", "space", "next", "dismiss"],
+]
