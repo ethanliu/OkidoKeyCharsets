@@ -18914,6 +18914,7 @@
 八兩半斤	0	ba1 liang3 ban4 jin1
 八八八	5	ba1 ba1 ba1
 八八六	6	ba1 ba1 liu4
+八八坑道	0	ba1 ba1 keng1 dao4
 八八節	0	ba1 ba1 jie2
 八六七	2	ba1 liu4 qi1
 八六二	5	ba1 liu4 er4
@@ -25275,6 +25276,7 @@
 北商	4	bei3 shang1
 北商大	0	bei3 shang1 da4
 北回歸線	1	bei3 hui2 gui1 xian4
+北固礁	0	bei3 gu4 jiao1
 北國	145	bei3 guo2
 北國風光	1	bei3 guo2 feng1 guang1
 北地	134	bei3 di4
@@ -25361,6 +25363,7 @@
 北洋軍	4	bei3 yang2 jun1
 北洋軍閥	4	bei3 yang2 jun1 fa2
 北海	125	bei3 hai3
+北海坑道	0	bei3 hai3 keng1 dao4
 北海岸	23	bei3 hai3 an4
 北海道	50	bei3 hai3 dao4
 北海道人	0	bei3 hai3 dao4 ren2
@@ -35641,6 +35644,7 @@
 四部	33	si4 bu4
 四部合唱	0	si4 bu4 he2 chang4
 四鄉	1	si4 xiang1
+四鄉五島	0	si4 xiang1 wu3 dao3
 四鄰	2	si4 lin2
 四里	0	si4 li3
 四重	25	si4 chong2
@@ -36099,6 +36103,7 @@
 國中小學	51	guo2 zhong1 xiao3 xue2
 國中生	103	guo2 zhong1 sheng1
 國中部	11	guo2 zhong1 bu4
+國之北疆	0	guo2 zhi1 bei3 jiang1
 國之重寶	0	guo2 zhi1 zhong4 bao3
 國事	43	guo2 shi4
 國二	147	guo2 er4
@@ -37393,6 +37398,7 @@
 坂	19	ban3
 坂本龍一	0	ban3 ben3 long2 yi1
 坂本龍馬	0	ban3 ben3 long2 ma3
+坂里水庫	0	ban3 li3 shui3 ku4
 坃	0	xun1
 坄	0	tou2
 坅	0	qin3
@@ -37579,6 +37585,7 @@
 坣	0	tang2
 坤	356	kun1
 坤伶	0	kun1 ling2
+坤坵	0	kun1 qiu1
 坤宅	0	kun1 zhai2
 坤輿	1	kun1 yu2
 坤造	0	kun1 zao4
@@ -38603,6 +38610,7 @@
 塗鴉	65	tu2 ya1
 塗鴨	0	tu2 ya1
 塘	168	tang2
+塘后道	0	tang2 hou4 dao4
 塙	1	qiao1
 塚	50	zhong3
 塛	0	li4
@@ -40106,6 +40114,7 @@
 夜光	5	ye4 guang1
 夜光杯	0	ye4 guang1 bei1
 夜光漆	0	ye4 guang1 qi1
+夜光藻	0	ye4 guang1 zao3
 夜光錶	0	ye4 guang1 biao3
 夜勤	1	ye4 qin2
 夜半	18	ye4 ban4
@@ -40541,6 +40550,9 @@
 大地春回	2	da4 di4 chun1 hui2
 大地震	106	da4 di4 zhen4
 大坌坑文化	0	da4 ben4 keng1 wen2 hua4
+大坵	0	da4 qiu1
+大坵島	0	da4 qiu1 dao3
+大坵橋	0	da4 qiu1 qiao2
 大型	1100	da4 xing2
 大型企業	36	da4 xing2 qi4 ye4
 大型的	76	da4 xing2 de5
@@ -40973,6 +40985,7 @@
 大漠	23	da4 mo4
 大漢	46	da4 han4
 大漢工商	0	da4 han4 gong1 shang1
+大漢據點	0	da4 han4 ju4 dian3
 大漢溪	9	da4 han4 xi1
 大漲	61	da4 zhang3
 大漲大跌	0	da4 zhang3 da4 die2
@@ -48519,6 +48532,7 @@
 小丈夫	0	xiao3 zhang4 fu1
 小三	106	xiao3 san1
 小三子	0	xiao3 san1 zi5
+小三通	0	xiao3 san1 tong1
 小不忍則亂大謀	0	xiao3 bu4 ren3 ze2 luan4 da4 mou2
 小不點	11	xiao3 bu4 dian3
 小不點兒	1	xiao3 bu4 dian3 er2
@@ -48654,6 +48668,8 @@
 小坡	0	xiao3 po1
 小坪	1	xiao3 ping2
 小坪數	1	xiao3 ping2 shu4
+小坵	0	xiao3 qiu1
+小坵島	0	xiao3 qiu1 dao3
 小型	449	xiao3 xing2
 小型化	10	xiao3 xing2 hua4
 小型股	32	xiao3 xing2 gu3
@@ -67633,6 +67649,8 @@
 搖桿	15	yao2 gan3
 搖椅	7	yao2 yi3
 搖槳	2	yao2 jiang3
+搖櫓	0	yao2 lu3
+搖櫓船	0	yao2 lu3 chuan2
 搖滾	139	yao2 gun3
 搖滾區	0	yao2 gun3 qu1
 搖滾樂	30	yao2 gun3 yue4
@@ -68543,6 +68561,7 @@
 播音劇	0	bo4 yin1 ju4
 播音員	6	bo4 yin1 yuan2
 播音室	1	bo1 yin1 shi4
+播音站	0	bo4 yin1 zhan4
 撮	87	cuo4
 撮口呼	0	cuo4 kou3 hu1
 撮合	51	cuo4 he2
@@ -70693,13 +70712,13 @@
 教條	49	jiao4 tiao2
 教條主義	4	jiao4 tiao2 zhu3 yi4
 教條式	4	jiao4 tiao2 shi4
-教檢	0	jiao1 jian3
+教檢	0	jiao4 jian3
 教權	31	jiao4 quan2
 教民	13	jiao4 min2
 教法	42	jiao4 fa3
 教派	41	jiao4 pai4
 教父	36	jiao4 fu4
-教甄	0	jiao1 zhen1
+教甄	0	jiao4 zhen1
 教的	229	jiao1 de5
 教皇	18	jiao4 huang2
 教皇新堡	0	jiao4 huang2 xin1 bao3
@@ -77867,6 +77886,7 @@
 東臨	0	dong1 lin2
 東至	1	dong1 zhi4
 東芝	29	dong1 zhi1
+東莒	0	dong1 ju3
 東莒島	2	dong1 ju3 dao3
 東莞	6	dong1 guan3
 東華	42	dong1 hua2
@@ -87654,6 +87674,7 @@
 洤	0	quan2
 津	1102	jin1
 津梁	2	jin1 liang2
+津沙	0	jin1 sha1
 津津有味	31	jin1 jin1 you3 wei4
 津津樂道	34	jin1 jin1 le4 dao4
 津浦路	0	jin1 pu3 lu4
@@ -95331,6 +95352,7 @@
 燕雀處屋	0	yan4 que4 chu3 wu1
 燕食	0	yan4 shi2
 燕餃	0	yan4 jiao3
+燕鷗	0	yan4 ou1
 燕麥	9	yan4 mai4
 燕麥片	5	yan4 mai4 pian4
 燕麥粥	0	yan4 mai4 zhou1
@@ -102167,6 +102189,7 @@
 白毫之賜	0	bai2 hao2 zhi1 si4
 白水	19	bai2 shui3
 白沙	22	bai2 sha1
+白沙港	0	bai2 sha1 gang3
 白沙灣	8	bai2 sha1 wan1
 白沙瓦	0	bai2 sha1 wa3
 白沙糖	0	bai2 sha1 tang2
@@ -107311,6 +107334,7 @@
 福氣	58	fu2 qi4
 福澤	4	fu2 ze2
 福澤諭吉	2	fu2 ze2 yu4 ji2
+福澳港	0	fu2 ao4 gang3
 福無雙至	0	fu2 wu2 shuang1 zhi4
 福營	4	fu2 ying2
 福營國中	2	fu2 ying2 guo2 zhong1
@@ -109091,6 +109115,7 @@
 窕邃	0	tiao3 sui4
 窖	22	jiao4
 窖子	1	jiao4 zi5
+窖藏	0	jiao4 cang2
 窗	1528	chuang1
 窗口	173	chuang1 kou3
 窗台	17	chuang1 tai2
@@ -112386,6 +112411,8 @@
 紅粉佳人	0	hong2 fen3 jia1 ren2
 紅粉知己	4	hong2 fen3 zhi1 ji3
 紅糖	0	hong2 tang2
+紅糟	0	hong2 zao1
+紅糟肉	0	hong2 zao1 rou4
 紅紅	55	hong2 hong2
 紅紅的	11	hong2 hong2 de5
 紅紅綠綠	7	hong2 hong2 lu4 lu4
@@ -115373,6 +115400,7 @@
 繼任	27	ji4 ren4
 繼任者	3	ji4 ren4 zhe3
 繼位	9	ji4 wei4
+繼光餅	0	ji4 guang1 bing3
 繼嗣	1	ji4 si4
 繼子	1	ji4 zi3
 繼室	1	ji4 shi4
@@ -122112,6 +122140,7 @@
 芙蓉	25	fu2 rong2
 芙蓉出水	0	fu2 rong2 chu1 shui3
 芙蓉花	1	fu2 rong2 hua1
+芙蓉酥	0	fu2 rong2 su1
 芙麗曼	0	fu2 li4 man4
 芚	0	tun2
 芛	0	wei3
@@ -122558,6 +122587,7 @@
 芸芸	11	yun2 yun2
 芸芸眾生	6	yun2 yun2 zhong4 sheng1
 芹	56	qin2
+芹壁	0	qin2 bi4
 芹菜	17	qin2 cai4
 芹菜汁	1	qin2 cai4 zhi1
 芹菜湯	0	qin2 cai4 tang1
@@ -125606,6 +125636,7 @@
 藍白拖	2	lan2 bai2 tuo1
 藍白色	1	lan2 bai2 se4
 藍皮書	0	lan2 pi2 shu1
+藍眼淚	0	lan2 yan3 lei4
 藍眼珠	5	lan2 yan3 zhu1
 藍眼睛	2	lan2 yan3 jing1
 藍碧色	1	lan2 bi4 se4
@@ -129313,6 +129344,8 @@
 西廂記	0	xi1 xiang1 ji4
 西廠	0	xi1 chang3
 西式	58	xi1 shi4
+西引	0	xi1 yin3
+西引島	0	xi1 yin3 dao3
 西往	2	xi1 wang3
 西征	2	xi1 zheng1
 西從	4	xi1 cong2
@@ -137727,6 +137760,7 @@
 軍心	16	jun1 xin1
 軍心渙散	0	jun1 xin1 huan4 san4
 軍情	27	jun1 qing2
+軍情館	0	jun1 qing2 guan3
 軍戶	0	jun1 hu4
 軍援	2	jun1 yuan2
 軍政	44	jun1 zheng4
@@ -140721,6 +140755,7 @@
 連寄	0	lian2 ji4
 連寫	2	lian2 xie3
 連射	0	lian2 she4
+連島沙洲	0	lian2 dao3 sha1 zhou1
 連帶	169	lian2 dai4
 連帶而來	0	lian2 dai4 er2 lai2
 連帶處分	2	lian2 dai4 chu3 fen4
@@ -148249,6 +148284,9 @@
 閩南話	23	min3 nan2 hua4
 閩南語	138	min3 nan2 yu3
 閩南調	1	min3 nan2 diao4
+閩東	0	min3 dong1
+閩東話	0	min3 dong1 hua4
+閩東語	0	min3 dong1 yu3
 閩江	12	min3 jiang1
 閩江流域	0	min3 jiang1 liu2 yu4
 閩省	0	min3 sheng3
@@ -151275,6 +151313,7 @@
 雲南白藥	2	yun2 nan2 bai2 yao4
 雲南省	2	yun2 nan2 sheng3
 雲南菜	0	yun2 nan2 cai4
+雲台山	0	yun2 tai2 shan1
 雲合霧集	0	yun2 he2 wu4 ji2
 雲吞	6	yun2 tun1
 雲吞麵	2	yun2 tun1 mian4
@@ -155889,6 +155928,7 @@
 馬眼	1	ma3 yan3
 馬祖	252	ma3 zu3
 馬祖地區	24	ma3 zu3 di4 qu1
+馬祖酥	0	ma3 zu3 su1
 馬禮遜	1	ma3 li3 xun4
 馬糞	41	ma3 fen4
 馬糞紙	0	ma3 fen4 zhi3
@@ -157233,6 +157273,7 @@
 高畫質	31	gao1 hua4 zhi2
 高畫質電視	3	gao1 hua4 zhi2 dian4 shi4
 高瘦	8	gao1 shou4
+高登島	0	gao1 deng1 dao3
 高的	782	gao1 de5
 高盧	1	gao1 lu2
 高盧人	1	gao1 lu2 ren2
@@ -158646,6 +158687,7 @@
 鳳陽	13	feng4 yang2
 鳳陽花鼓	1	feng4 yang2 hua1 gu3
 鳳雛	0	feng4 chu2
+鳳頭燕鷗	0	feng4 tou2 yan4 ou1
 鳳飛飛	28	feng4 fei1 fei1
 鳳駕	0	feng4 jia4
 鳳鳴	10	feng4 ming2
